@@ -4,21 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="dark">
-    <title>Changelog — Elite UI</title>
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Browse Elite UI release notes for the Galaxy S21 series, including build changes, fixes and device-specific updates.">
+    <title>Release Notes | Elite UI</title>
+    <link rel="canonical" href="https://elitetest1.github.io/eui/changelog.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Elite UI">
+    <meta property="og:title" content="Release Notes | Elite UI">
+    <meta property="og:description" content="Build changes, fixes and device-specific updates for Elite UI on the Galaxy S21 series.">
+    <meta property="og:url" content="https://elitetest1.github.io/eui/changelog.html">
+    <meta property="og:image" content="https://elitetest1.github.io/eui/assets/social-preview.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Elite UI, a community-built One UI ROM for the Galaxy S21 series">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Release Notes | Elite UI">
+    <meta name="twitter:description" content="Build changes, fixes and device-specific updates for Elite UI on the Galaxy S21 series.">
+    <meta name="twitter:image" content="https://elitetest1.github.io/eui/assets/social-preview.png">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text style='fill:%23e84050' y='.9em' font-size='90'>E</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
     <style>
         .vip-highlight {
-            color: #f5c842;
+            color: #ff6872;
             font-weight: 700;
             animation: vipGlow 2s ease-in-out infinite alternate;
         }
         @keyframes vipGlow {
-            from { text-shadow: 0 0 4px rgba(245,200,66,0.3); }
-            to   { text-shadow: 0 0 12px rgba(245,200,66,0.7), 0 0 24px rgba(245,200,66,0.3); }
+            from { text-shadow: 0 0 4px rgba(255, 104, 114,0.3); }
+            to   { text-shadow: 0 0 12px rgba(255, 104, 114,0.7), 0 0 24px rgba(255, 104, 114,0.3); }
         }
 
         .changelog-version-tag {
@@ -50,8 +68,8 @@
 
         /* override for latest — uses updated var name */
         .changelog-entry.latest {
-            border-color: rgba(232, 64, 80, 0.35);
-            background: linear-gradient(135deg, rgba(232,64,80,0.08) 0%, var(--card-bg, var(--card-background)) 60%);
+            border-color: rgba(229, 57, 69, 0.35);
+            background: linear-gradient(135deg, rgba(229, 57, 69,0.08) 0%, var(--card-bg, var(--card-background)) 60%);
         }
 
         .changelog-entry.latest::before {
@@ -90,7 +108,7 @@
 
 <nav class="navbar" id="navbar">
     <div class="container">
-        <a href="index.html" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Elite UI</a>
+        <a href="index.html" class="logo"><img src="assets/logo.png" alt="" class="logo-mark">Elite UI</a>
 
         <div class="nav-right-section">
             <div class="nav-menu" id="mobile-menu">
@@ -124,7 +142,7 @@
 
                     <div class="nav-menu-section">
                         <span class="nav-menu-section-label" data-translate="menu_section_community">Community</span>
-                        <a href="https://t.me/eliteui" target="_blank" class="nav-menu-link"><i class="fab fa-telegram"></i><span data-translate="telegram_button">Telegram</span></a>
+                        <a href="https://t.me/eliteui" target="_blank" rel="noopener noreferrer" class="nav-menu-link"><i class="fab fa-telegram"></i><span data-translate="telegram_button">Telegram</span></a>
                         <button type="button" class="nav-menu-link nav-menu-totop" id="nav-menu-totop"><i class="fas fa-arrow-up"></i><span data-translate="menu_back_top">Back to Top</span></button>
                     </div>
                 </div>
@@ -174,11 +192,11 @@
     <section class="changelog-content-section">
         <div class="container">
 
-            <div class="changelog-entry latest reveal">
+            <div class="changelog-entry latest">
                 <div class="changelog-version-tag">Latest Release — <span class="vip-highlight">⭐ VIP Exclusive</span></div>
                 <h3>Elite UI v8.6.1</h3>
 
-                <p style="margin-bottom:1rem; color:var(--text-muted); font-size:0.9rem;">This release is exclusively available to <strong style="color:#f5c842;">VIP members</strong>. <a href="vip.html" style="color:var(--primary-color);">Get VIP access →</a></p>
+                <p style="margin-bottom:1rem; color:var(--text-muted); font-size:0.9rem;">This release is exclusively available to <strong style="color:#ff6872;">VIP members</strong>. <a href="vip.html" style="color:var(--primary-color);">Get VIP access →</a></p>
 
                 <p style="font-weight:600; margin-bottom:0.4rem;">🚀 Initial 8.6.1</p>
                 <ul>
@@ -226,7 +244,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <div class="changelog-version-tag">Free Release</div>
                 <h3>Elite UI v8.6.0</h3>
 
@@ -277,11 +295,11 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <div class="changelog-version-tag"><span class="vip-highlight">⭐ VIP Exclusive</span></div>
                 <h3>Elite UI v8.5.3</h3>
 
-                <p style="margin-bottom:1rem; color:var(--text-muted); font-size:0.9rem;">This release is exclusively available to <strong style="color:#f5c842;">VIP members</strong>. <a href="vip.html" style="color:var(--primary-color);">Get VIP access →</a></p>
+                <p style="margin-bottom:1rem; color:var(--text-muted); font-size:0.9rem;">This release is exclusively available to <strong style="color:#ff6872;">VIP members</strong>. <a href="vip.html" style="color:var(--primary-color);">Get VIP access →</a></p>
 
                 <p style="font-weight:600; margin-bottom:0.4rem;">⚙️ Elite UI Settings</p>
                 <ul>
@@ -333,7 +351,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <div class="changelog-version-tag">Free Release</div>
                 <h3>Elite UI v8.5.2</h3>
                 <p style="font-weight:600; margin-bottom:0.4rem;">🐛 Fixes &amp; Improvements</p>
@@ -358,7 +376,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal" style="opacity:0.75;">
+            <div class="changelog-entry" style="opacity:0.75;">
                 <h3>Elite UI v8.5.1</h3>
                 <ul>
                     <li>Based on S901BXXUMHZD1 from Galaxy S22 5G (r0s).</li>
@@ -376,7 +394,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <h3>Elite UI v8.5</h3>
                 <ul>
                     <li>Initial release of OneUI 8.5 based on Android 16 QPR2.</li>
@@ -385,7 +403,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <h3>Elite UI v8.4</h3>
                 <ul>
                     <li>OneUI 8.5 apps</li>
@@ -404,7 +422,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <h3>Elite UI v8.3.1</h3>
                 <ul>
                     <li>Nuked Samsung's Low Memory Killer Daemon.</li>
@@ -429,7 +447,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <h3>Elite UI v8.2</h3>
                 <ul>
                     <li>Fixed SecureFolder. Fixed Dex.</li>
@@ -449,7 +467,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <h3>Elite UI v8.1</h3>
                 <ul>
                     <li>Based on Stable OneUI 8 from S25FE firmware. Only64 port.</li>
@@ -466,7 +484,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <h3>Elite UI v8.0.1</h3>
                 <ul>
                     <li>Hotfix update.</li>
@@ -478,7 +496,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <h3>Elite UI v8.0</h3>
                 <ul>
                     <li>Initial release. Based on S23FE OneUI 8 firmware. Spoofed Z Flip 7.</li>
@@ -492,7 +510,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <h3>Elite UI v7.1</h3>
                 <ul>
                     <li>Based on latest S23FE firmware. Removed useless libs. Fixed CSC.</li>
@@ -512,7 +530,7 @@
                 </ul>
             </div>
 
-            <div class="changelog-entry reveal">
+            <div class="changelog-entry">
                 <h3>5202 — First Public Release (2025-08-09)</h3>
                 <ul>
                     <li>First public release for site.</li>
@@ -530,11 +548,11 @@
 <footer class="footer">
     <div class="container">
         <div class="footer-inner">
-            <a href="index.html" class="footer-logo">Elite UI</a>
+            <a href="index.html" class="footer-logo"><img src="assets/logo.png" alt="" class="footer-logo-mark">Elite UI</a>
             <div class="footer-links">
                 <a href="index.html">Home</a>
                 <a href="vip.html">VIP</a>
-                <a href="https://t.me/eliteui" target="_blank">Telegram</a>
+                <a href="https://t.me/eliteui" target="_blank" rel="noopener noreferrer">Telegram</a>
             </div>
             <p class="footer-credits" data-translate="credits">Credits to Tizziano Provenzano, @YACINEGTI</p>
             <p class="footer-copy">&copy; 2026 Elite UI Project. All rights reserved.</p>

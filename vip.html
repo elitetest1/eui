@@ -4,23 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="dark">
-    <meta name="description" content="Elite UI VIP Membership — Exclusive builds, priority support and more">
-    <title>VIP Membership — Elite UI</title>
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Support Elite UI development and get VIP access to builds, project updates and community support for the Galaxy S21 series.">
+    <title>VIP Membership | Elite UI</title>
+    <link rel="canonical" href="https://elitetest1.github.io/eui/vip.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Elite UI">
+    <meta property="og:title" content="VIP Membership | Elite UI">
+    <meta property="og:description" content="Support Elite UI development and get VIP access to builds, project updates and community support for the Galaxy S21 series.">
+    <meta property="og:url" content="https://elitetest1.github.io/eui/vip.html">
+    <meta property="og:image" content="https://elitetest1.github.io/eui/assets/social-preview.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Elite UI, a community-built One UI ROM for the Galaxy S21 series">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="VIP Membership | Elite UI">
+    <meta name="twitter:description" content="Support Elite UI development and get VIP access to builds, project updates and community support for the Galaxy S21 series.">
+    <meta name="twitter:image" content="https://elitetest1.github.io/eui/assets/social-preview.png">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" crossorigin="anonymous"/>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text style='fill:%23e84050' y='.9em' font-size='90'>E</text></svg>">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
     <style>
         /* VIP-page specific extras */
         .vip-member-count-badge {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(245, 200, 66, 0.1);
-            border: 1px solid rgba(245, 200, 66, 0.3);
-            color: #f5c842;
+            background: rgba(255, 104, 114, 0.1);
+            border: 1px solid rgba(255, 104, 114, 0.3);
+            color: #ff6872;
             padding: 6px 18px;
             border-radius: 50px;
             font-size: 0.82rem;
@@ -32,7 +49,7 @@
             content: '';
             width: 7px; height: 7px;
             border-radius: 50%;
-            background: #f5c842;
+            background: #ff6872;
             animation: blink 1.5s ease-in-out infinite;
         }
 
@@ -61,7 +78,7 @@
         }
 
         .benefit-card:hover {
-            border-color: rgba(232, 64, 80, 0.3);
+            border-color: rgba(229, 57, 69, 0.3);
             background: var(--card-bg-hover, var(--card-background));
             transform: translateY(-4px);
         }
@@ -94,7 +111,7 @@
 
         .pricing-cta-btn {
             display: block;
-            background: linear-gradient(135deg, var(--primary-color), #c43a3a);
+            background: linear-gradient(135deg, var(--primary-color), #b71c2c);
             color: white;
             padding: 12px 20px;
             border-radius: 12px;
@@ -104,7 +121,7 @@
             text-align: center;
             border: none;
             cursor: pointer;
-            font-family: 'Poppins', sans-serif;
+            font-family: 'DM Sans', sans-serif;
             transition: all 0.3s var(--ease);
         }
 
@@ -132,7 +149,7 @@
             font-weight: 600;
             cursor: pointer;
             transition: all 0.2s;
-            font-family: 'Poppins', sans-serif;
+            font-family: 'DM Sans', sans-serif;
         }
 
         .filter-btn.active,
@@ -144,9 +161,9 @@
 
         .filter-btn.gold.active,
         .filter-btn.gold:hover {
-            border-color: #f5c842;
-            color: #f5c842;
-            background: rgba(245,200,66,0.08);
+            border-color: #ff6872;
+            color: #ff6872;
+            background: rgba(255, 104, 114,0.08);
         }
     </style>
 </head>
@@ -195,7 +212,7 @@
 
 <nav class="navbar" id="navbar">
     <div class="container">
-        <a href="index.html" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Elite UI</a>
+        <a href="index.html" class="logo"><img src="assets/logo.png" alt="" class="logo-mark">Elite UI</a>
         
         <div class="nav-right-section">
             <div class="nav-menu" id="mobile-menu">
@@ -229,7 +246,7 @@
 
                     <div class="nav-menu-section">
                         <span class="nav-menu-section-label" data-translate="menu_section_community">Community</span>
-                        <a href="https://t.me/eliteui" target="_blank" class="nav-menu-link"><i class="fab fa-telegram"></i><span data-translate="telegram_button">Telegram</span></a>
+                        <a href="https://t.me/eliteui" target="_blank" rel="noopener noreferrer" class="nav-menu-link"><i class="fab fa-telegram"></i><span data-translate="telegram_button">Telegram</span></a>
                         <button type="button" class="nav-menu-link nav-menu-totop" id="nav-menu-totop"><i class="fas fa-arrow-up"></i><span data-translate="menu_back_top">Back to Top</span></button>
                     </div>
                 </div>
@@ -282,46 +299,46 @@
 <main>
     <section class="vip-info-section">
         <div class="container">
-            <h2 class="section-title reveal" data-translate="vip_benefits_title">What You Get</h2>
-            <div class="section-title-line reveal"></div>
+            <h2 class="section-title" data-translate="vip_benefits_title">What You Get</h2>
+            <div class="section-title-line"></div>
 
             <div class="benefit-grid">
-                <div class="benefit-card reveal">
+                <div class="benefit-card">
                     <span class="benefit-icon">🚀</span>
                     <div class="benefit-content">
                         <h4 data-translate="vip_benefit1_title">Exclusive Beta Builds</h4>
                         <p data-translate="vip_benefit1_desc">Access beta builds and cutting-edge features before the public release.</p>
                     </div>
                 </div>
-                <div class="benefit-card reveal reveal-delay-1">
+                <div class="benefit-card">
                     <span class="benefit-icon">⚡</span>
                     <div class="benefit-content">
                         <h4 data-translate="vip_benefit2_title">Instant Updates</h4>
                         <p data-translate="vip_benefit2_desc">Get the latest ROM versions the moment they drop, with no waiting.</p>
                     </div>
                 </div>
-                <div class="benefit-card reveal reveal-delay-2">
+                <div class="benefit-card">
                     <span class="benefit-icon">💬</span>
                     <div class="benefit-content">
                         <h4 data-translate="vip_benefit3_title">Priority Support</h4>
                         <p data-translate="vip_benefit3_desc">Direct attention from the developer. Your issues are addressed first.</p>
                     </div>
                 </div>
-                <div class="benefit-card reveal reveal-delay-3">
+                <div class="benefit-card">
                     <span class="benefit-icon">🗳️</span>
                     <div class="benefit-content">
                         <h4 data-translate="vip_benefit4_title">Feature Voting</h4>
                         <p data-translate="vip_benefit4_desc">A voice and vote in the future direction of Elite UI features.</p>
                     </div>
                 </div>
-                <div class="benefit-card reveal">
+                <div class="benefit-card">
                     <span class="benefit-icon">🏆</span>
                     <div class="benefit-content">
                         <h4 data-translate="vip_benefit5_title">VIP Telegram Rank</h4>
                         <p data-translate="vip_benefit5_desc">Exclusive VIP rank displayed in the Elite UI Telegram group.</p>
                     </div>
                 </div>
-                <div class="benefit-card reveal reveal-delay-1">
+                <div class="benefit-card">
                     <span class="benefit-icon">🤝</span>
                     <div class="benefit-content">
                         <h4 data-translate="vip_benefit6_title">Support Development</h4>
@@ -330,7 +347,7 @@
                 </div>
             </div>
 
-            <div class="disclaimer-box reveal" style="margin-top:2rem;">
+            <div class="disclaimer-box" style="margin-top:2rem;">
                 <ul>
                     <li data-translate="vip_disc1">This is a voluntary contribution to support development. Refunds are not applicable.</li>
                     <li data-translate="vip_disc2">Access is managed via a private Telegram group. You must provide your username.</li>
@@ -344,28 +361,28 @@
 
     <section id="plans" style="padding: 2rem 0 4rem;">
         <div class="container">
-            <h2 class="section-title reveal" data-translate="vip_plans_section_title">Choose Your Plan</h2>
-            <div class="section-title-line reveal"></div>
-            <p class="about-description reveal" data-translate="vip_plans_section_desc">Select your preferred membership tier and elevate your Elite UI experience.</p>
+            <h2 class="section-title" data-translate="vip_plans_section_title">Choose Your Plan</h2>
+            <div class="section-title-line"></div>
+            <p class="about-description" data-translate="vip_plans_section_desc">Select your preferred membership tier and elevate your Elite UI experience.</p>
 
             <div class="pricing-cards">
-                <div class="pricing-card reveal reveal-delay-1">
+                <div class="pricing-card">
                     <h3 data-translate="vip_plan1_name">1 Month</h3>
                     <div class="price">$10<span>USD</span></div>
                     <p data-translate="vip_plan1_desc">Perfect for trying out VIP exclusive benefits.</p>
                 </div>
-                <div class="pricing-card reveal reveal-delay-2">
+                <div class="pricing-card">
                     <h3 data-translate="vip_plan3_name">3 Months</h3>
                     <div class="price">$24<span>USD</span></div>
                     <p data-translate="vip_plan3_desc">Great value for medium-term priority access.</p>
                 </div>
-                <div class="pricing-card popular reveal">
+                <div class="pricing-card popular">
                     <div class="badge" data-translate="vip_plan2_badge">🔥 Best Value</div>
                     <h3 data-translate="vip_plan2_name">1 Year</h3>
                     <div class="price">$45<span>USD</span></div>
                     <p data-translate="vip_plan2_desc">The ultimate Elite UI experience at the best price.</p>
                 </div>
-                <div class="pricing-card pricing-card-lifetime reveal reveal-delay-3">
+                <div class="pricing-card pricing-card-lifetime">
                     <div class="badge badge-lifetime">♾️ VIP++</div>
                     <h3 data-translate="vip_plan4_name">Lifetime</h3>
                     <div class="price">$119<span>USD</span></div>
@@ -374,14 +391,14 @@
             </div>
 
 
-            <div class="installments-card reveal">
+            <div class="installments-card">
                 <div class="installments-head">
                     <span class="installments-badge" data-translate="vip_inst_badge">💳 NEW</span>
                     <h3 data-translate="vip_inst_title">Pay in Installments</h3>
                     <p data-translate="vip_inst_desc">Can't pay the full amount at once? Choose the <strong>1 Year</strong> or <strong>Lifetime (VIP++)</strong> plan and pay it in small parts — weekly or monthly, at a pace that works for you.</p>
                 </div>
                 <div class="installments-steps">
-                    <div class="installments-step"><span class="step-num">1</span><p data-translate="vip_inst_step1">Message <a href="https://t.me/elitegalaxy" target="_blank">@elitegalaxy</a> and pick your plan.</p></div>
+                    <div class="installments-step"><span class="step-num">1</span><p data-translate="vip_inst_step1">Message <a href="https://t.me/elitegalaxy" target="_blank" rel="noopener noreferrer">@elitegalaxy</a> and pick your plan.</p></div>
                     <div class="installments-step"><span class="step-num">2</span><p data-translate="vip_inst_step2">We agree on an amount and frequency (weekly, monthly...) that fits you.</p></div>
                     <div class="installments-step"><span class="step-num">3</span><p data-translate="vip_inst_step3">Pay each installment and send the proof. Once the full amount is paid, your plan is activated.</p></div>
                 </div>
@@ -389,15 +406,15 @@
                     <div class="installments-example"><strong data-translate="vip_plan2_name">1 Year</strong><span data-translate="vip_inst_ex_year">e.g. $45 = 9 weekly payments of $5</span></div>
                     <div class="installments-example gold"><strong>VIP++ <span data-translate="vip_plan4_name">Lifetime</span></strong><span data-translate="vip_inst_ex_life">e.g. $119 = 6 monthly payments of ~$20</span></div>
                 </div>
-                <a href="https://t.me/elitegalaxy" target="_blank" class="cta-button vip-btn installments-cta" data-translate="vip_inst_cta">Ask for an installment plan</a>
+                <a href="https://t.me/elitegalaxy" target="_blank" rel="noopener noreferrer" class="cta-button vip-btn installments-cta" data-translate="vip_inst_cta">Ask for an installment plan</a>
             </div>
 
             <div style="text-align: center; margin-top: 3rem;">
                 <p class="about-description" style="margin-bottom: 1.5rem; font-weight: 600; color: var(--text);" data-translate="vip_payment_title">
                     Choose your payment method:
                 </p>
-                <div class="payment-buttons reveal">
-                    <a href="https://onetouch.astropay.com/payment?external_reference_id=dCYtjQ33AKqEioevpbDvZVVkL2wnJAMz" target="_blank" class="payment-btn">
+                <div class="payment-buttons">
+                    <a href="https://onetouch.astropay.com/payment?external_reference_id=dCYtjQ33AKqEioevpbDvZVVkL2wnJAMz" target="_blank" rel="noopener noreferrer" class="payment-btn">
                         <i class="fas fa-credit-card"></i> AstroPay
                     </a>
                     <button id="binance-btn" class="payment-btn">
@@ -413,14 +430,14 @@
                         <i class="fa-brands fa-paypal"></i> PayPal
                     </button>
                 </div>
-                <p class="paypal-notice reveal" data-translate="vip_paypal_static_notice">
+                <p class="paypal-notice" data-translate="vip_paypal_static_notice">
                     ⚠️ <strong>PayPal</strong> is accepted as a universal payment method, but it's not recommended — due to transaction fees, prices via PayPal are 16% higher.
                 </p>
             </div>
 
-            <div class="important-note reveal" style="margin-top: 2.5rem;" data-translate="vip_payment_note">
+            <div class="important-note" style="margin-top: 2.5rem;" data-translate="vip_payment_note">
                 <strong>IMPORTANT:</strong> After payment, send proof of payment + your selected plan to 
-                <a href="https://t.me/elitegalaxy" target="_blank">@elitegalaxy</a> on Telegram to be added to the private VIP group.
+                <a href="https://t.me/elitegalaxy" target="_blank" rel="noopener noreferrer">@elitegalaxy</a> on Telegram to be added to the private VIP group.
             </div>
         </div>
     </section>
@@ -429,11 +446,11 @@
 
     <section style="padding: 2rem 0 5rem;">
         <div class="container">
-            <h2 class="section-title reveal" data-translate="vip_members_title">Active VIP Members</h2>
-            <div class="section-title-line reveal"></div>
-            <p class="about-description reveal" data-translate="vip_members_desc">Real-time subscription status for our amazing supporters.</p>
+            <h2 class="section-title" data-translate="vip_members_title">Active VIP Members</h2>
+            <div class="section-title-line"></div>
+            <p class="about-description" data-translate="vip_members_desc">Real-time subscription status for our amazing supporters.</p>
 
-            <div class="members-filter reveal">
+            <div class="members-filter">
                 <button class="filter-btn active" data-filter="all" data-translate="vip_filter_all">All Members</button>
                 <button class="filter-btn gold" data-filter="vip-plus" data-translate="vip_filter_plus">⭐ VIP+ (Annual)</button>
                 <button class="filter-btn" data-filter="active" data-translate="vip_filter_active">Active Only</button>
@@ -449,12 +466,12 @@
 <footer class="footer">
     <div class="container">
         <div class="footer-inner">
-            <a href="index.html" class="footer-logo">Elite UI</a>
+            <a href="index.html" class="footer-logo"><img src="assets/logo.png" alt="" class="footer-logo-mark">Elite UI</a>
             <div class="footer-links">
                 <a href="index.html" data-translate="features_link">Home</a>
                 <a href="vip.html" data-translate="vip_link">VIP</a>
                 <a href="changelog.html" data-translate="changelog_title">Changelog</a>
-                <a href="https://t.me/eliteui" target="_blank" data-translate="telegram_button">Telegram</a>
+                <a href="https://t.me/eliteui" target="_blank" rel="noopener noreferrer" data-translate="telegram_button">Telegram</a>
             </div>
             <p class="footer-copy">&copy; 2026 Elite UI Project. All rights reserved.</p>
         </div>

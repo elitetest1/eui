@@ -8,77 +8,74 @@ document.addEventListener('DOMContentLoaded', () => {
             features_link: "Features",
             screenshots_link: "Screenshots",
             devices_link: "Devices",
-            main_title: "Elite UI",
-            subtitle_phrases: [
-                "The definitive experience, built upon One UI 8.5",
-                "Extreme privacy. Maximum performance.",
-                "Galaxy AI. Full RAW camera. Floppy Kernel.",
-                "Built for enthusiasts. Refined for everyone."
-            ],
-            hero_badge: "One UI 8.5 — Now Available",
+            main_title: "One UI,<br><span>made personal.</span>",
+            hero_kicker: "Elite UI / Galaxy S21 series",
+            hero_badge: "The next release is in development",
+            hero_intro: "A community-built One UI ROM for the Galaxy S21 family. Follow along for release news and device availability.",
+            hero_follow_button: "Follow release news",
+            hero_footnote: "For Exynos Galaxy S21 · Android 16 · One UI 8.5 base",
+            preview_title: "Everyday controls, considered.",
+            preview_caption: "A closer look at the Elite UI quick panel.",
             stat_vip: "VIP Members",
-            stat_devices: "Supported Devices",
-            stat_features: "Core Features",
-            stat_base: "OneUI Base",
-            vip_promo_title: "Go <span class='gold'>VIP</span> — <span class='red'>Elite</span> Access",
-            vip_promo_desc: "Support the project and unlock exclusive builds, priority support, and the latest updates before anyone else.",
-            vip_pill_1: "🚀 Beta Builds",
-            vip_pill_2: "⚡ Instant Updates",
-            vip_pill_3: "💬 Priority Support",
-            vip_pill_4: "🗳️ Vote on Features",
-            vip_pill_5: "🏆 VIP Rank",
-            vip_plans_btn: "See VIP Plans — from $10",
-            join_community_btn: "Join Community",
-            download_button: "View Devices",
+            stat_devices: "Device builds",
+            stat_features: "Android base",
+            stat_base: "One UI base",
+            vip_promo_title: "Support the project. Get <span class='gold'>VIP access</span>.",
+            vip_promo_desc: "VIP helps fund development and includes early builds, priority support, and access to a private Telegram group.",
+            vip_pill_1: "Early builds",
+            vip_pill_2: "Release updates",
+            vip_pill_3: "Priority support",
+            vip_pill_4: "Feature voting",
+            vip_pill_5: "Private Telegram group",
+            vip_plans_btn: "View VIP membership",
+            join_community_btn: "Visit the community",
+            download_button: "Browse device builds",
             telegram_button: "Telegram",
             donations_button: "Donations",
-            about_title: "What is Elite UI?",
-            what_is_custom_rom: "A custom ROM based on One UI 8.5 is a modified version of Samsung's official software. It retains the core look and feel of One UI but adds new features, performance enhancements, and customizations that aren't available on the standard firmware.",
-            what_is_elite_ui: "Elite UI is a custom firmware currently in development for Samsung Galaxy devices. It is engineered upon the latest version of Samsung's user experience and incorporates extra features and adjustments to deliver the best out-of-the-box performance and usability.",
-            features_title: "Features",
-            feature1_title: "Glaze UX v1.0",
-            feature1_desc: "A brand-new design layer over One UI 8.5 — reworked icons, smoother animations, and a cleaner, more modern look across every screen.",
-            feature2_title: "Galaxy AI — S26 Series",
-            feature2_desc: "Full Galaxy AI ported from the S26 Series, a 3B-parameter NPU model, and the latest Samsung LLM — offline text tasks, live translation and summaries, no internet required.",
-            feature3_title: "Elite UI Settings",
-            feature3_desc: "A powerful in-ROM control center: system monitor, performance modes, CPU/GPU temps, RAM monitor, battery stats, display tuning, and more — all in real time.",
-            feature4_title: "Pro Camera — 4K 120fps",
-            feature4_desc: "Full Camera2API and RAW support on every lens. 4K 120fps in Pro Video mode. Pro Mode unlocked on the telephoto sensor.",
-            feature5_title: "Floppy Kernel",
-            feature5_desc: "Custom Floppy Kernel with Elite UI's own DVFS implementation, tuned for maximum battery life, stability, and peak performance on Exynos 2100.",
-            feature6_title: "Root-Friendly, Bank-App Safe",
-            feature6_desc: "KernelSU root hiding, Play Integrity Fix and a built-in Keybox Loader, all included by default — full root access without breaking your banking or streaming apps.",
-            feature7_title: "Extreme Privacy",
-            feature7_desc: "ATrace, graphics tracing and system logging fully disabled. Secure screenshot, absolute privacy mode, and screenshot/recording detection nuked.",
-            feature8_title: "Elite App Manager",
-            feature8_desc: "Disable any system or user app in real-time, with no reboot needed. Full control over your device's installed software — handle with care.",
-            screenshots_title: "Screenshots",
-            devices_title: "Supported Devices",
+            about_kicker: "The project",
+            about_title: "Built around the Galaxy S21.",
+            what_is_custom_rom: "Elite UI is a community-built One UI ROM for Samsung’s Exynos Galaxy S21 family. It brings newer Galaxy software to familiar hardware, with changes guided by the people who use it.",
+            what_is_elite_ui: "From Glaze UX and Galaxy AI ports to camera controls and kernel tuning, each release balances daily usability with the freedom to make the phone your own. Feature availability varies by device and build.",
+            features_kicker: "A guided tour",
+            features_title: "See what changes day to day.",
+            features_intro: "Take a guided look at four parts of the Elite UI experience.",
+            features_tablist_label: "Explore Elite UI by category",
+            feature_tab_interface: "Interface",
+            feature_tab_camera: "Camera",
+            feature_tab_performance: "Performance",
+            feature_tab_control: "Control",
+            feature_interface_title: "One UI, with its own point of view.",
+            feature_interface_desc: "Glaze UX refines blur, icons and motion, while selected Galaxy AI tools add new ways to get things done. Availability varies by device and build.",
+            feature_camera_title: "More room to make the shot yours.",
+            feature_camera_desc: "Expanded Camera2 and RAW access, Pro controls for the telephoto lens, and Pro Video up to 4K at 120 fps. Options vary by device and camera.",
+            feature_performance_title: "Tuning built around Exynos 2100.",
+            feature_performance_desc: "Floppy Kernel and Elite UI Settings bring performance modes, temperatures, memory and battery stats together. The tools show system behavior; results depend on use.",
+            feature_control_title: "More of the phone is yours to shape.",
+            feature_control_desc: "KernelSU, system privacy tools and Elite App Manager add options for advanced users. Third-party app compatibility depends on each app and your setup.",
+            feature_gallery_link: "See real screens",
+            feature_visual_interface: "The quick panel, reworked",
+            feature_visual_camera: "Pro Video",
+            feature_visual_performance: "System benchmark",
+            feature_visual_control: "Elite UI Settings",
+            screenshots_kicker: "On the phone",
+            screenshots_title: "A closer look.",
+            screenshots_intro: "Real screens from the current build, captured on supported Galaxy devices.",
+            devices_kicker: "Find your build",
+            devices_title: "Device builds",
+            devices_intro: "Check the device code and release status before downloading. Builds are not interchangeable.",
             credits: "Credits to Tizziano Provenzano 'elite', SAMSUNG, ExtremeROM, Ronoa Enzo🇦🇷, Ravindu🇱🇰, Orangecat🇹🇭, oevrik🇷🇺, ExtremeXT🇷🇴, Luminance🇻🇳, FPSensor🇦🇷, Flopster🇦🇷, Pritam🇮🇳, Matteo🇮🇹, Pablo🇦🇷, Nico Lopez🇦🇷, LZTEAMPROJECT🇧🇷",
-            install_steps_title: "Install Steps",
-            disclaimer_title: "Disclaimer",
-            disclaimer_1: "Your warranty is now void.",
-            disclaimer_2: "We are not responsible for bricked devices, dead SD cards, thermonuclear war, or you getting fired because the alarm app failed.",
-            disclaimer_3: "Please do some research if you have any concerns about flashing this ROM before flashing it!",
-            disclaimer_4: "YOU are choosing to make these modifications, and if you point the finger at us for messing up your device, we will laugh at you. HARD!",
-            bootloader_title: "Bootloader unlocking",
-            bootloader_step1: "Enable Developer options in settings.",
-            bootloader_step2: "Plug the phone to the PC.",
-            bootloader_step3: "Keep pressing the button of volumen up and volumen down.",
-            bootloader_step4: "Now keep pressed up button to get in Bootloader Unlock Mode.",
-            bootloader_step5: "Press vol + to unlock bootloader.",
-            rom_install_title: "ROM Install Steps",
-            rom_install_step1: "Make sure you're on the latest Stock firmware (Check on SamFW).",
-            rom_install_step2: "Make sure your OEM Bootloader is Unlocked.",
-            rom_install_step3: "Download OFOX/TWRP, VBmeta.img.",
-            rom_install_step4: "Put device in Download Mode.",
-            rom_install_step5: "Load OFOX/TWRP TAR file in AP, and under Odin Options, untick Auto Reboot.",
-            rom_install_step6: "Force reboot by holding POWER + Vol Down.",
-            rom_install_step7: "While on OFOX/TWRP, go to Wipe, Advanced and wipe all partitions.",
-            rom_install_step8: "Put OFOX/TWRP in Sideload mode.",
-            rom_install_step9: "Sideload the ROM from the computer:",
-            rom_install_step10: "Before restart go to wipe and format data.",
-            rom_install_step11: "Reboot and enjoy!",
+            install_kicker: "Before you flash",
+            install_steps_title: "Install guide",
+            install_intro: "Before starting, check the release status, prerequisites and known issues for your model.",
+            install_device_title: "Use the guide for your device",
+            install_device_copy: "Each build has its own recovery, firmware and data wipe requirements. Follow the guide published with your exact device’s release.",
+            install_device_link: "Open the release channel",
+            disclaimer_title: "Before you begin",
+            disclaimer_1: "Installing unofficial firmware can permanently trip Samsung’s Knox Warranty Bit, disable some Knox services, and affect your warranty.",
+            disclaimer_2: "A wrong file or missed step can erase data or prevent the phone from booting.",
+            disclaimer_3: "Back up your data and confirm the device model, firmware, and release notes before you start.",
+            disclaimer_4: "You are responsible for the changes you make to your device.",
+            changelog_kicker: "What changed",
             changelog_title: "Changelog",
             view_changelog_button: "<i class='fas fa-clock-rotate-left'></i> View Full Changelog →",
             join_vip_button: "⭐ Join VIP",
@@ -143,89 +140,94 @@ document.addEventListener('DOMContentLoaded', () => {
             vip_paypal_modal_desc: "PayPal is a universal payment method, but it's not the recommended one: due to transaction fees, all prices below already include a 16% surcharge.",
             vip_paypal_accept_btn: "Accept and continue transaction",
             vip_paypal_cancel_btn: "Cancel",
-            menu_section_navigate: "Navigate",
+            menu_section_shortcuts: "Shortcuts",
+            menu_section_explore: "Explore",
             menu_section_community: "Community",
-            menu_home: "Home",
+            menu_builds: "Browse device builds",
+            menu_releases: "Release notes",
+            menu_features: "ROM overview",
             menu_install_guide: "Install Guide",
-            menu_back_top: "Back to Top",
-            menu_vip_title: "VIP Membership",
-            menu_vip_blurb: "Exclusive devices, faster support &amp; more"
+            menu_community_copy: "Release updates and help from the community.",
+            menu_release_status: "Android 16 · One UI 8.5",
+            menu_language: "Language",
+            menu_nav_label: "Mobile navigation",
+            menu_primary_label: "Primary navigation",
+            menu_quicklinks_label: "Quick links",
+            menu_open: "Menu",
+            menu_close: "Close menu"
         },
         es: {
             features_link: "Características",
             screenshots_link: "Capturas",
             devices_link: "Dispositivos",
-            main_title: "Elite UI",
-            subtitle_phrases: [
-                "La experiencia definitiva, construida sobre One UI 8.5",
-                "Privacidad extrema. Máximo rendimiento.",
-                "Galaxy AI. Cámara RAW completa. Floppy Kernel.",
-                "Creado para entusiastas. Refinado para todos."
-            ],
-            hero_badge: "One UI 8.5 — Ya Disponible",
+            main_title: "One UI,<br><span>a tu manera.</span>",
+            hero_kicker: "Elite UI / Serie Galaxy S21",
+            hero_badge: "El próximo lanzamiento está en desarrollo",
+            hero_intro: "Una ROM One UI creada por la comunidad para la familia Galaxy S21. Sigue las novedades del lanzamiento y la compatibilidad de cada dispositivo.",
+            hero_follow_button: "Seguir novedades",
+            hero_footnote: "Para Galaxy S21 Exynos · Android 16 · Base One UI 8.5",
+            preview_title: "Controles diarios, bien pensados.",
+            preview_caption: "Un vistazo al panel rápido de Elite UI.",
             stat_vip: "Miembros VIP",
-            stat_devices: "Dispositivos Soportados",
-            stat_features: "Funciones Principales",
-            stat_base: "Base OneUI",
-            vip_promo_title: "Hazte <span class='gold'>VIP</span> — Acceso <span class='red'>Elite</span>",
-            vip_promo_desc: "Apoya el proyecto y desbloquea builds exclusivas, soporte prioritario y las últimas actualizaciones antes que nadie.",
-            vip_pill_1: "🚀 Builds Beta",
-            vip_pill_2: "⚡ Actualizaciones Rápidas",
-            vip_pill_3: "💬 Soporte Prioritario",
-            vip_pill_4: "🗳️ Votar Funciones",
-            vip_pill_5: "🏆 Rango VIP",
-            vip_plans_btn: "Ver Planes VIP — desde $10",
-            join_community_btn: "Unirse a la Comunidad",
-            download_button: "Ver Dispositivos",
+            stat_devices: "Versiones por dispositivo",
+            stat_features: "Base de Android",
+            stat_base: "Base One UI",
+            vip_promo_title: "Apoya el proyecto. Accede a <span class='gold'>VIP</span>.",
+            vip_promo_desc: "VIP ayuda a financiar el desarrollo e incluye builds anticipadas, soporte prioritario y acceso a un grupo privado de Telegram.",
+            vip_pill_1: "Builds anticipadas",
+            vip_pill_2: "Novedades de versiones",
+            vip_pill_3: "Soporte prioritario",
+            vip_pill_4: "Votación de funciones",
+            vip_pill_5: "Grupo privado de Telegram",
+            vip_plans_btn: "Ver membresía VIP",
+            join_community_btn: "Visitar la comunidad",
+            download_button: "Ver versiones por dispositivo",
             telegram_button: "Telegram",
             donations_button: "Donaciones",
-            about_title: "¿Qué es Elite UI?",
-            what_is_custom_rom: "Una ROM personalizada basada en One UI 8.5 es una versión modificada del software oficial de Samsung. Conserva el aspecto central de One UI pero añade nuevas funciones, mejoras de rendimiento y personalizaciones.",
-            what_is_elite_ui: "Elite UI es un firmware personalizado en desarrollo para dispositivos Samsung Galaxy. Está diseñado sobre la última versión de la experiencia de usuario de Samsung e incorpora funciones adicionales para el mejor rendimiento.",
-            features_title: "Características",
-            feature1_title: "Glaze UX v1.0",
-            feature1_desc: "Una capa de diseño totalmente nueva sobre One UI 8.5: iconos renovados, animaciones más fluidas y una estética más limpia y moderna en cada pantalla.",
-            feature2_title: "Galaxy AI — Serie S26",
-            feature2_desc: "Galaxy AI completo portado desde la Serie S26, modelo NPU de 3B parámetros y el último Samsung LLM: tareas de texto, traducción en vivo y resúmenes sin conexión a internet.",
-            feature3_title: "Elite UI Settings",
-            feature3_desc: "Un potente panel de control integrado en la ROM: monitor del sistema, modos de rendimiento, temperaturas CPU/GPU, monitor de RAM, estadísticas de batería y ajustes de pantalla, todo en tiempo real.",
-            feature4_title: "Cámara Pro — 4K 120fps",
-            feature4_desc: "Soporte completo de Camera2API y RAW en todos los lentes. Grabación 4K 120fps en Modo Pro Video. Modo Pro desbloqueado en el sensor telefoto.",
-            feature5_title: "Floppy Kernel",
-            feature5_desc: "Kernel Floppy personalizado con DVFS propio de Elite UI, optimizado para la máxima duración de batería, estabilidad y rendimiento en Exynos 2100.",
-            feature6_title: "Root sin Problemas, Apps Bancarias a Salvo",
-            feature6_desc: "Ocultamiento de root vía KernelSU, Play Integrity Fix y un Keybox Loader integrado por defecto: acceso root completo sin romper tus apps de banco o streaming.",
-            feature7_title: "Privacidad Extrema",
-            feature7_desc: "ATrace, trazado de gráficos y registros del sistema completamente desactivados. Captura segura, modo privacidad absoluta y detección de capturas/grabaciones eliminada.",
-            feature8_title: "Elite App Manager",
-            feature8_desc: "Desactiva cualquier app del sistema o de usuario en tiempo real, sin reiniciar. Control total sobre el software instalado en tu dispositivo — úsalo con cuidado.",
-            screenshots_title: "Capturas de Pantalla",
-            devices_title: "Dispositivos Soportados",
+            about_kicker: "El proyecto",
+            about_title: "Pensada para Galaxy S21.",
+            what_is_custom_rom: "Elite UI es una ROM One UI creada por la comunidad para la familia Galaxy S21 Exynos de Samsung. Lleva software Galaxy más reciente a un dispositivo conocido, con cambios guiados por quienes lo usan.",
+            what_is_elite_ui: "Desde Glaze UX y funciones de Galaxy AI hasta controles de cámara y ajustes del kernel, cada versión busca equilibrar el uso diario con la libertad de personalizar el teléfono. Las funciones varían según el dispositivo y la versión.",
+            features_kicker: "Un recorrido guiado",
+            features_title: "Se nota en el uso de todos los días.",
+            features_intro: "Recorre cuatro áreas de Elite UI y descubre qué cambia en el Galaxy S21.",
+            features_tablist_label: "Explorar Elite UI por categoría",
+            feature_tab_interface: "Interfaz",
+            feature_tab_camera: "Cámara",
+            feature_tab_performance: "Rendimiento",
+            feature_tab_control: "Control",
+            feature_interface_title: "One UI, con una identidad propia.",
+            feature_interface_desc: "Glaze UX ajusta desenfoques, iconos y animaciones; además, algunas funciones de Galaxy AI suman nuevas herramientas. La disponibilidad varía según el dispositivo y la versión.",
+            feature_camera_title: "Más libertad para hacer la toma a tu manera.",
+            feature_camera_desc: "Acceso ampliado a Camera2 y RAW, controles Pro para la telefoto y Pro Video hasta 4K a 120 fps. Las opciones dependen del dispositivo y la cámara.",
+            feature_performance_title: "Ajustes pensados para Exynos 2100.",
+            feature_performance_desc: "Floppy Kernel y Elite UI Settings reúnen modos de rendimiento, temperaturas, memoria y batería. Las métricas muestran el estado del sistema; el resultado depende del uso.",
+            feature_control_title: "Más opciones para adaptar tu teléfono.",
+            feature_control_desc: "KernelSU, herramientas de privacidad y Elite App Manager suman opciones para usuarios avanzados. La compatibilidad con apps de terceros depende de cada app y configuración.",
+            feature_gallery_link: "Ver capturas reales",
+            feature_visual_interface: "Panel rápido renovado",
+            feature_visual_camera: "Pro Video",
+            feature_visual_performance: "Prueba del sistema",
+            feature_visual_control: "Elite UI Settings",
+            screenshots_kicker: "En el teléfono",
+            screenshots_title: "De cerca.",
+            screenshots_intro: "Pantallas reales de la versión actual, capturadas en dispositivos Galaxy compatibles.",
+            devices_kicker: "Encuentra tu versión",
+            devices_title: "Versiones por dispositivo",
+            devices_intro: "Comprueba el código del dispositivo y el estado de la versión antes de descargar. Las builds no son intercambiables.",
             credits: "Créditos a Tizziano Provenzano 'Elite', SAMSUNG, ExtremeROM, Ronoa Enzo🇦🇷, Ravindu🇱🇰, Orangecat🇹🇭, oevrik🇷🇺, ExtremeXT🇷🇴, Luminance🇻🇳, FPSensor🇦🇷, Flopster🇦🇷, Pritam🇮🇳, Matteo🇮🇹, Pablo🇦🇷, Nico Lopez🇦🇷, LZTEAMPROJECT🇧🇷",
-            install_steps_title: "Pasos de Instalación",
-            disclaimer_title: "Descargo de Responsabilidad",
-            disclaimer_1: "Tu garantía queda anulada.",
-            disclaimer_2: "No nos hacemos responsables por dispositivos brickeados, tarjetas SD dañadas o si te despiden porque la alarma falló.",
-            disclaimer_3: "¡Por favor investiga antes de flashear esta ROM!",
-            disclaimer_4: "TÚ estás eligiendo hacer estas modificaciones. Si nos culpas, nos reiremos. ¡MUY FUERTE!",
-            bootloader_title: "Desbloqueo del Bootloader",
-            bootloader_step1: "Habilita las Opciones de desarrollador.",
-            bootloader_step2: "Conecta el teléfono al PC.",
-            bootloader_step3: "Mantén presionados Vol arriba y Vol abajo.",
-            bootloader_step4: "Mantén presionado Vol arriba para entrar al Modo de Desbloqueo.",
-            bootloader_step5: "Presiona vol + para desbloquear el bootloader.",
-            rom_install_title: "Pasos de Instalación de la ROM",
-            rom_install_step1: "Asegúrate de estar en el último firmware de fábrica (SamFW).",
-            rom_install_step2: "Asegúrate de que tu Bootloader OEM esté Desbloqueado.",
-            rom_install_step3: "Descarga OFOX/TWRP y VBmeta.img.",
-            rom_install_step4: "Pon el dispositivo en Modo Download.",
-            rom_install_step5: "Carga el archivo TAR de OFOX/TWRP en Odin, desmarca Auto Reboot.",
-            rom_install_step6: "Fuerza el reinicio: POWER + Vol Abajo.",
-            rom_install_step7: "En OFOX/TWRP, ve a Wipe → Advanced y formatea todas las particiones.",
-            rom_install_step8: "Pon OFOX/TWRP en modo Sideload.",
-            rom_install_step9: "Haz sideload a la ROM:",
-            rom_install_step10: "Antes de reiniciar, formatea los datos.",
-            rom_install_step11: "¡Reinicia y a disfrutar!",
+            install_kicker: "Antes de flashear",
+            install_steps_title: "Guía de instalación",
+            install_intro: "Antes de empezar, comprueba el estado de la versión, los requisitos y los problemas conocidos de tu modelo.",
+            install_device_title: "Usa la guía de tu dispositivo",
+            install_device_copy: "Cada versión tiene requisitos propios de recovery, firmware y borrado de datos. Sigue la guía publicada para la versión exacta de tu dispositivo.",
+            install_device_link: "Abrir el canal de novedades",
+            disclaimer_title: "Antes de empezar",
+            disclaimer_1: "Instalar software no oficial puede activar permanentemente Knox Warranty Bit, impedir el uso de algunas funciones Knox y afectar la garantía.",
+            disclaimer_2: "Un archivo incorrecto o un paso omitido puede borrar datos o impedir que el teléfono arranque.",
+            disclaimer_3: "Haz una copia de seguridad y confirma el modelo, el firmware y las notas de la versión antes de empezar.",
+            disclaimer_4: "Eres responsable de los cambios que hagas en tu dispositivo.",
+            changelog_kicker: "Novedades",
             changelog_title: "Lista de Cambios",
             view_changelog_button: "<i class='fas fa-clock-rotate-left'></i> Ver Lista de Cambios Completa →",
             join_vip_button: "⭐ Unirse al VIP",
@@ -290,89 +292,94 @@ document.addEventListener('DOMContentLoaded', () => {
             vip_paypal_modal_desc: "PayPal es un método de pago universal, pero no es el recomendado: por las comisiones, todos los precios de abajo ya incluyen un recargo del 16%.",
             vip_paypal_accept_btn: "Aceptar y continuar la transacción",
             vip_paypal_cancel_btn: "Cancelar",
-            menu_section_navigate: "Navegación",
+            menu_section_shortcuts: "Accesos directos",
+            menu_section_explore: "Explorar",
             menu_section_community: "Comunidad",
-            menu_home: "Inicio",
+            menu_builds: "Ver builds por dispositivo",
+            menu_releases: "Notas de lanzamiento",
+            menu_features: "Recorrido por la ROM",
             menu_install_guide: "Guía de Instalación",
-            menu_back_top: "Volver Arriba",
-            menu_vip_title: "Membresía VIP",
-            menu_vip_blurb: "Dispositivos exclusivos, soporte prioritario &amp; más"
+            menu_community_copy: "Novedades y ayuda de la comunidad.",
+            menu_release_status: "Android 16 · One UI 8.5",
+            menu_language: "Idioma",
+            menu_nav_label: "Navegación móvil",
+            menu_primary_label: "Navegación principal",
+            menu_quicklinks_label: "Accesos rápidos",
+            menu_open: "Menú",
+            menu_close: "Cerrar menú"
         },
         hi: {
             features_link: "विशेषताएँ",
             screenshots_link: "स्क्रीनशॉट",
             devices_link: "डिवाइस",
-            main_title: "Elite UI",
-            subtitle_phrases: [
-                "वन यूआई 8.5 पर आधारित बेहतरीन अनुभव",
-                "अत्यधिक गोपनीयता। अधिकतम प्रदर्शन।",
-                "गैलेक्सी एआई। पूर्ण रॉ (RAW) कैमरा। Floppy Kernel।",
-                "उत्साही लोगों के लिए निर्मित। सभी के लिए परिष्कृत।"
-            ],
-            hero_badge: "वन यूआई 8.5 — अब उपलब्ध है",
+            main_title: "One UI,<br><span>अपने अंदाज़ में।</span>",
+            hero_kicker: "Elite UI / Galaxy S21 सीरीज़",
+            hero_badge: "अगला रिलीज़ विकास में है",
+            hero_intro: "Galaxy S21 परिवार के लिए समुदाय द्वारा बनाई गई One UI ROM। नए रिलीज़ और डिवाइस उपलब्धता की खबरें पाते रहें।",
+            hero_follow_button: "रिलीज़ की खबरें देखें",
+            hero_footnote: "Exynos Galaxy S21 के लिए · Android 16 · One UI 8.5 बेस",
+            preview_title: "रोज़मर्रा के कंट्रोल, सोच-समझकर।",
+            preview_caption: "Elite UI के क्विक पैनल की एक झलक।",
             stat_vip: "वीआईपी सदस्य",
-            stat_devices: "समर्थित डिवाइस",
-            stat_features: "मुख्य सुविधाएँ",
-            stat_base: "वन यूआई बेस",
-            vip_promo_title: "<span class='gold'>वीआईपी</span> बनें — <span class='red'>एलीट</span> एक्सेस",
-            vip_promo_desc: "प्रोजेक्ट का समर्थन करें और विशेष बिल्ड, प्राथमिकता समर्थन, और सबसे पहले नवीनतम अपडेट अनलॉक करें।",
-            vip_pill_1: "🚀 बीटा बिल्ड",
-            vip_pill_2: "⚡ त्वरित अपडेट",
-            vip_pill_3: "💬 प्राथमिकता समर्थन",
-            vip_pill_4: "🗳️ सुविधाओं पर वोट करें",
-            vip_pill_5: "🏆 वीआईपी रैंक",
-            vip_plans_btn: "वीआईपी प्लान देखें — $10 से शुरू",
-            join_community_btn: "समुदाय से जुड़ें",
-            download_button: "डिवाइस देखें",
+            stat_devices: "डिवाइस बिल्ड",
+            stat_features: "Android बेस",
+            stat_base: "One UI बेस",
+            vip_promo_title: "प्रोजेक्ट का साथ दें। <span class='gold'>VIP</span> एक्सेस पाएं।",
+            vip_promo_desc: "VIP सदस्यता विकास में मदद करती है और शुरुआती बिल्ड, प्राथमिकता सहायता तथा निजी Telegram समूह का एक्सेस देती है।",
+            vip_pill_1: "शुरुआती बिल्ड",
+            vip_pill_2: "रिलीज़ अपडेट",
+            vip_pill_3: "प्राथमिकता सहायता",
+            vip_pill_4: "फीचर वोटिंग",
+            vip_pill_5: "निजी Telegram समूह",
+            vip_plans_btn: "VIP सदस्यता देखें",
+            join_community_btn: "समुदाय देखें",
+            download_button: "डिवाइस बिल्ड देखें",
             telegram_button: "टेलीग्राम",
             donations_button: "दान",
-            about_title: "एलीट यूआई क्या है?",
-            what_is_custom_rom: "वन यूआई 8.5 पर आधारित कस्टम रोम सैमसंग के आधिकारिक सॉफ़्टवेयर का एक संशोधित संस्करण है। यह वन यूआई के मुख्य स्वरूप को बरकरार रखता है, लेकिन इसमें नई सुविधाएँ, प्रदर्शन संवर्द्धन और अनुकूलन शामिल हैं जो मानक फ़र्मवेयर पर उपलब्ध नहीं हैं।",
-            what_is_elite_ui: "एलीट यूआई एक कस्टम फर्मवेयर है जो वर्तमान में सैमसंग गैलेक्सी उपकरणों के लिए विकास में है। यह सैमसंग के नवीनतम उपयोगकर्ता अनुभव पर बनाया गया है और बॉक्स के बाहर सर्वश्रेष्ठ प्रदर्शन और उपयोगिता प्रदान करने के लिए अतिरिक्त सुविधाओं और समायोजनों को शामिल करता है।",
-            features_title: "विशेषताएँ",
-            feature1_title: "Glaze UX v1.0",
-            feature1_desc: "One UI 8.5 के ऊपर एक बिल्कुल नई डिज़ाइन लेयर — नए आइकन, स्मूथ एनिमेशन और हर स्क्रीन पर एक साफ़, आधुनिक लुक।",
-            feature2_title: "Galaxy AI — S26 सीरीज़",
-            feature2_desc: "S26 सीरीज़ से पोर्ट किया गया पूर्ण Galaxy AI, 3B-पैरामीटर NPU मॉडल और नवीनतम Samsung LLM — बिना इंटरनेट के टेक्स्ट कार्य, लाइव अनुवाद और सारांश।",
-            feature3_title: "Elite UI Settings",
-            feature3_desc: "ROM में बना शक्तिशाली कंट्रोल सेंटर: सिस्टम मॉनीटर, परफॉर्मेंस मोड, CPU/GPU तापमान, RAM मॉनीटर, बैटरी आँकड़े और डिस्प्ले ट्यूनिंग — सब रियल-टाइम में।",
-            feature4_title: "Pro कैमरा — 4K 120fps",
-            feature4_desc: "हर लेंस पर पूर्ण Camera2API और RAW सपोर्ट। Pro Video मोड में 4K 120fps रिकॉर्डिंग। टेलीफोटो सेंसर पर Pro Mode अनलॉक।",
-            feature5_title: "Floppy Kernel",
-            feature5_desc: "Elite UI के खुद के DVFS के साथ कस्टम Floppy Kernel, Exynos 2100 पर अधिकतम बैटरी जीवन, स्थिरता और प्रदर्शन के लिए ट्यून किया गया।",
-            feature6_title: "Root-Friendly, बैंक ऐप्स सेफ",
-            feature6_desc: "डिफ़ॉल्ट रूप से शामिल KernelSU रूट हाइडिंग, Play Integrity Fix और बिल्ट-इन Keybox Loader — बैंकिंग या स्ट्रीमिंग ऐप्स तोड़े बिना पूर्ण रूट एक्सेस।",
-            feature7_title: "अत्यधिक गोपनीयता",
-            feature7_desc: "ATrace, ग्राफिक्स ट्रेसिंग और सिस्टम लॉगिंग पूरी तरह बंद। सुरक्षित स्क्रीनशॉट, परम गोपनीयता मोड, और स्क्रीनशॉट/रिकॉर्डिंग डिटेक्शन हटाया गया।",
-            feature8_title: "Elite App Manager",
-            feature8_desc: "बिना रिबूट किए किसी भी सिस्टम या यूज़र ऐप को रियल-टाइम में बंद करें। अपने डिवाइस पर स्थापित सॉफ़्टवेयर पर पूर्ण नियंत्रण — सावधानी से उपयोग करें।",
-            screenshots_title: "स्क्रीनशॉट",
-            devices_title: "समर्थित डिवाइस",
+            about_kicker: "प्रोजेक्ट",
+            about_title: "Galaxy S21 को ध्यान में रखकर।",
+            what_is_custom_rom: "Elite UI, Samsung के Exynos Galaxy S21 परिवार के लिए समुदाय द्वारा बनाई गई One UI ROM है। यह परिचित हार्डवेयर पर नया Galaxy सॉफ़्टवेयर लाती है और बदलाव उन लोगों के सुझावों से होते हैं जो इसे इस्तेमाल करते हैं।",
+            what_is_elite_ui: "Glaze UX और Galaxy AI पोर्ट से लेकर कैमरा कंट्रोल और kernel tuning तक, हर रिलीज़ रोज़मर्रा के उपयोग और फोन को अपने तरीके से बदलने की आज़ादी में संतुलन रखती है। सुविधाएँ डिवाइस और बिल्ड के अनुसार बदलती हैं।",
+            features_kicker: "एक निर्देशित परिचय",
+            features_title: "रोज़मर्रा के इस्तेमाल में फर्क देखें।",
+            features_intro: "Elite UI के चार पहलुओं को देखें और जानें कि Galaxy S21 में क्या बदलता है।",
+            features_tablist_label: "श्रेणी के अनुसार Elite UI देखें",
+            feature_tab_interface: "इंटरफ़ेस",
+            feature_tab_camera: "कैमरा",
+            feature_tab_performance: "परफ़ॉर्मेंस",
+            feature_tab_control: "कंट्रोल",
+            feature_interface_title: "अपनी अलग पहचान वाली One UI।",
+            feature_interface_desc: "Glaze UX blur, icons और animations को बेहतर बनाता है; Galaxy AI के कुछ टूल काम करने के नए तरीके जोड़ते हैं। उपलब्धता डिवाइस और बिल्ड पर निर्भर करती है।",
+            feature_camera_title: "तस्वीर पर अपना अंदाज़ रखने की आज़ादी।",
+            feature_camera_desc: "Camera2 और RAW का विस्तृत ऐक्सेस, telephoto lens के लिए Pro controls और 4K 120 fps तक Pro Video। विकल्प डिवाइस और कैमरे पर निर्भर करते हैं।",
+            feature_performance_title: "Exynos 2100 के लिए तैयार tuning।",
+            feature_performance_desc: "Floppy Kernel और Elite UI Settings में performance modes, तापमान, memory और battery stats मिलते हैं। परिणाम आपके इस्तेमाल पर निर्भर करते हैं।",
+            feature_control_title: "अपने फ़ोन को और तरीकों से ढालें।",
+            feature_control_desc: "KernelSU, privacy tools और Elite App Manager उन्नत उपयोगकर्ताओं को अधिक विकल्प देते हैं। दूसरे ऐप की अनुकूलता उसकी नीतियों और आपकी सेटिंग पर निर्भर करती है।",
+            feature_gallery_link: "असली स्क्रीन देखें",
+            feature_visual_interface: "नया क्विक पैनल",
+            feature_visual_camera: "Pro Video",
+            feature_visual_performance: "सिस्टम बेंचमार्क",
+            feature_visual_control: "Elite UI Settings",
+            screenshots_kicker: "फोन पर",
+            screenshots_title: "एक नज़दीकी नज़र।",
+            screenshots_intro: "मौजूदा बिल्ड के असली स्क्रीनशॉट, समर्थित Galaxy डिवाइस पर लिए गए।",
+            devices_kicker: "अपना बिल्ड चुनें",
+            devices_title: "डिवाइस बिल्ड",
+            devices_intro: "डाउनलोड से पहले डिवाइस कोड और रिलीज़ की स्थिति देखें। अलग डिवाइस के बिल्ड आपस में इस्तेमाल नहीं किए जा सकते।",
             credits: "श्रेय: Tizziano Provenzano 'elite', SAMSUNG, ExtremeROM, Ronoa Enzo🇦🇷, Ravindu🇱🇰, Orangecat🇹🇭, oevrik🇷🇺, ExtremeXT🇷🇴, Luminance🇻🇳, FPSensor🇦🇷, Flopster🇦🇷, Pritam🇮🇳, Matteo🇮🇹, Pablo🇦🇷, Nico Lopez🇦🇷, LZTEAMPROJECT🇧🇷",
-            install_steps_title: "स्थापना के चरण",
-            disclaimer_title: "अस्वीकरण (Disclaimer)",
-            disclaimer_1: "आपकी वारंटी अब शून्य हो गई है।",
-            disclaimer_2: "हम ईंट (bricked) हुए उपकरणों, डेड एसडी कार्ड, थर्मोन्यूक्लियर युद्ध, या अलार्म ऐप के विफल होने के कारण आपकी नौकरी जाने के लिए ज़िम्मेदार नहीं हैं।",
-            disclaimer_3: "कृपया इस रोम को फ्लैश करने से पहले शोध करें यदि आपको कोई चिंता है!",
-            disclaimer_4: "आप इन संशोधनों को करने का विकल्प चुन रहे हैं, और यदि आप अपने डिवाइस को खराब करने के लिए हम पर उंगली उठाते हैं, तो हम आप पर हंसेंगे। बहुत ज़ोर से!",
-            bootloader_title: "बूटलोडर अनलॉक करना",
-            bootloader_step1: "सेटिंग्स में डेवलपर विकल्प (Developer options) सक्षम करें।",
-            bootloader_step2: "फोन को पीसी से कनेक्ट करें।",
-            bootloader_step3: "वॉल्यूम अप और वॉल्यूम डाउन बटन को दबाए रखें।",
-            bootloader_step4: "अब बूटलोडर अनलॉक मोड में जाने के लिए अप बटन को दबाए रखें।",
-            bootloader_step5: "बूटलोडर अनलॉक करने के लिए vol + दबाएं।",
-            rom_install_title: "रोम स्थापना के चरण",
-            rom_install_step1: "सुनिश्चित करें कि आप नवीनतम स्टॉक फर्मवेयर पर हैं (SamFW पर जांचें)।",
-            rom_install_step2: "सुनिश्चित करें कि आपका ओईएम (OEM) बूटलोडर अनलॉक है।",
-            rom_install_step3: "OFOX/TWRP, VBmeta.img डाउनलोड करें।",
-            rom_install_step4: "डिवाइस को डाउनलोड मोड (Download Mode) में रखें।",
-            rom_install_step5: "OFOX/TWRP TAR फ़ाइल को AP में लोड करें, और Odin विकल्पों के अंतर्गत, Auto Reboot को अनटिक करें।",
-            rom_install_step6: "POWER + Vol Down दबाकर जबरन रीबूट करें।",
-            rom_install_step7: "OFOX/TWRP पर रहते हुए, Wipe, Advanced पर जाएं और सभी पार्टीशन वाइप करें।",
-            rom_install_step8: "OFOX/TWRP को साइडलोड (Sideload) मोड में रखें।",
-            rom_install_step9: "कंप्यूटर से रोम को साइडलोड करें:",
-            rom_install_step10: "रीस्टार्ट करने से पहले वाइप (wipe) पर जाएं और डेटा फॉर्मेट करें।",
-            rom_install_step11: "रीबूट करें और आनंद लें!",
+            install_kicker: "फ्लैश करने से पहले",
+            install_steps_title: "इंस्टॉलेशन गाइड",
+            install_intro: "शुरू करने से पहले अपने मॉडल के लिए रिलीज़ स्थिति, ज़रूरी शर्तें और ज्ञात समस्याएँ देखें।",
+            install_device_title: "अपने डिवाइस की गाइड देखें",
+            install_device_copy: "हर बिल्ड के recovery, firmware और data wipe के अलग निर्देश हैं। अपने डिवाइस की सटीक रिलीज़ के साथ प्रकाशित गाइड का पालन करें।",
+            install_device_link: "रिलीज़ चैनल खोलें",
+            disclaimer_title: "शुरू करने से पहले",
+            disclaimer_1: "अनौपचारिक फ़र्मवेयर इंस्टॉल करने से Knox Warranty Bit हमेशा के लिए सक्रिय हो सकता है, कुछ Knox सेवाएँ बंद हो सकती हैं और वारंटी प्रभावित हो सकती है।",
+            disclaimer_2: "गलत फ़ाइल या छूटा हुआ चरण डेटा मिटा सकता है या फ़ोन को बूट होने से रोक सकता है।",
+            disclaimer_3: "शुरू करने से पहले डेटा का बैकअप लें और मॉडल, फ़र्मवेयर तथा रिलीज़ नोट्स की पुष्टि करें।",
+            disclaimer_4: "अपने डिवाइस में किए गए बदलावों की ज़िम्मेदारी आपकी है।",
+            changelog_kicker: "क्या बदला",
             changelog_title: "चेंजलॉग (Changelog)",
             view_changelog_button: "<i class='fas fa-clock-rotate-left'></i> पूरा चेंजलॉग देखें →",
             join_vip_button: "⭐ वीआईपी से जुड़ें",
@@ -437,89 +444,94 @@ document.addEventListener('DOMContentLoaded', () => {
             vip_paypal_modal_desc: "PayPal एक सार्वभौमिक भुगतान विधि है, लेकिन अनुशंसित नहीं है: लेनदेन शुल्क के कारण, नीचे दी गई सभी कीमतों में पहले से ही 16% अधिभार शामिल है।",
             vip_paypal_accept_btn: "स्वीकार करें और लेनदेन जारी रखें",
             vip_paypal_cancel_btn: "रद्द करें",
-            menu_section_navigate: "नेविगेट करें",
+            menu_section_shortcuts: "सीधे लिंक",
+            menu_section_explore: "और देखें",
             menu_section_community: "समुदाय",
-            menu_home: "होम",
+            menu_builds: "डिवाइस बिल्ड देखें",
+            menu_releases: "रिलीज़ नोट्स",
+            menu_features: "ROM का परिचय",
             menu_install_guide: "इंस्टॉल गाइड",
-            menu_back_top: "ऊपर जाएँ",
-            menu_vip_title: "VIP सदस्यता",
-            menu_vip_blurb: "विशेष डिवाइस, तेज़ सहायता &amp; बहुत कुछ"
+            menu_community_copy: "समुदाय से रिलीज़ अपडेट और मदद।",
+            menu_release_status: "Android 16 · One UI 8.5",
+            menu_language: "भाषा",
+            menu_nav_label: "मोबाइल नेविगेशन",
+            menu_primary_label: "मुख्य नेविगेशन",
+            menu_quicklinks_label: "त्वरित लिंक",
+            menu_open: "मेन्यू",
+            menu_close: "मेन्यू बंद करें"
         },
         pt: {
             features_link: "Recursos",
             screenshots_link: "Capturas",
             devices_link: "Dispositivos",
-            main_title: "Elite UI",
-            subtitle_phrases: [
-                "A experiência definitiva, construída sobre a One UI 8.5",
-                "Privacidade extrema. Desempenho máximo.",
-                "Galaxy AI. Câmera RAW completa. Floppy Kernel.",
-                "Feito para entusiastas. Refinado para todos."
-            ],
-            hero_badge: "One UI 8.5 — Já Disponível",
+            main_title: "One UI,<br><span>do seu jeito.</span>",
+            hero_kicker: "Elite UI / série Galaxy S21",
+            hero_badge: "A próxima versão está em desenvolvimento",
+            hero_intro: "Uma ROM One UI feita pela comunidade para a família Galaxy S21. Acompanhe as novidades do lançamento e a disponibilidade por dispositivo.",
+            hero_follow_button: "Acompanhar novidades",
+            hero_footnote: "Para Galaxy S21 Exynos · Android 16 · Base One UI 8.5",
+            preview_title: "Controles do dia a dia, bem pensados.",
+            preview_caption: "Uma visão do painel rápido da Elite UI.",
             stat_vip: "Membros VIP",
-            stat_devices: "Dispositivos Suportados",
-            stat_features: "Recursos Principais",
-            stat_base: "Base OneUI",
-            vip_promo_title: "Seja <span class='gold'>VIP</span> — Acesso <span class='red'>Elite</span>",
-            vip_promo_desc: "Apoie o projeto e desbloqueie builds exclusivas, suporte prioritário e as últimas atualizações antes de todo mundo.",
-            vip_pill_1: "🚀 Builds Beta",
-            vip_pill_2: "⚡ Atualizações Rápidas",
-            vip_pill_3: "💬 Suporte Prioritário",
-            vip_pill_4: "🗳️ Votar em Recursos",
-            vip_pill_5: "🏆 Rank VIP",
-            vip_plans_btn: "Ver Planos VIP — a partir de $10",
-            join_community_btn: "Entrar na Comunidade",
-            download_button: "Ver Dispositivos",
+            stat_devices: "Versões por aparelho",
+            stat_features: "Base Android",
+            stat_base: "Base One UI",
+            vip_promo_title: "Apoie o projeto. Tenha acesso <span class='gold'>VIP</span>.",
+            vip_promo_desc: "A assinatura VIP ajuda a financiar o desenvolvimento e inclui builds antecipadas, suporte prioritário e acesso a um grupo privado no Telegram.",
+            vip_pill_1: "Builds antecipadas",
+            vip_pill_2: "Novidades das versões",
+            vip_pill_3: "Suporte prioritário",
+            vip_pill_4: "Votação de recursos",
+            vip_pill_5: "Grupo privado no Telegram",
+            vip_plans_btn: "Ver assinatura VIP",
+            join_community_btn: "Visitar a comunidade",
+            download_button: "Ver versões por aparelho",
             telegram_button: "Telegram",
             donations_button: "Doações",
-            about_title: "O que é a Elite UI?",
-            what_is_custom_rom: "Uma ROM customizada baseada na One UI 8.5 é uma versão modificada do software oficial da Samsung. Ela mantém o visual principal da One UI, mas adiciona novos recursos, melhorias de desempenho e personalizações que não estão disponíveis no firmware padrão.",
-            what_is_elite_ui: "A Elite UI é um firmware customizado atualmente em desenvolvimento para dispositivos Samsung Galaxy. É construído sobre a versão mais recente da experiência de usuário da Samsung e incorpora recursos extras e ajustes para entregar o melhor desempenho e usabilidade.",
-            features_title: "Recursos",
-            feature1_title: "Glaze UX v1.0",
-            feature1_desc: "Uma camada de design totalmente nova sobre a One UI 8.5 — ícones renovados, animações mais suaves e um visual mais limpo e moderno em todas as telas.",
-            feature2_title: "Galaxy AI — Série S26",
-            feature2_desc: "Galaxy AI completo portado da Série S26, modelo NPU com 3B parâmetros e o Samsung LLM mais recente — tarefas de texto, tradução ao vivo e resumos offline, sem internet.",
-            feature3_title: "Elite UI Settings",
-            feature3_desc: "Um poderoso painel de controle integrado à ROM: monitor do sistema, modos de desempenho, temperaturas CPU/GPU, monitor de RAM, estatísticas de bateria e ajustes de tela — tudo em tempo real.",
-            feature4_title: "Câmera Pro — 4K 120fps",
-            feature4_desc: "Suporte completo a Camera2API e RAW em todas as lentes. Gravação 4K 120fps no modo Pro Video. Modo Pro desbloqueado na lente telefoto.",
-            feature5_title: "Floppy Kernel",
-            feature5_desc: "Kernel Floppy customizado com DVFS próprio da Elite UI, otimizado para máxima duração de bateria, estabilidade e desempenho no Exynos 2100.",
-            feature6_title: "Root Sem Complicações, Apps Bancários Seguros",
-            feature6_desc: "Ocultação de root via KernelSU, Play Integrity Fix e um Keybox Loader integrado por padrão — root completo sem quebrar seus apps de banco ou streaming.",
-            feature7_title: "Privacidade Extrema",
-            feature7_desc: "ATrace, rastreamento gráfico e logs do sistema completamente desativados. Captura segura, modo privacidade absoluta e detecção de capturas/gravações removida.",
-            feature8_title: "Elite App Manager",
-            feature8_desc: "Desative qualquer app do sistema ou do usuário em tempo real, sem reiniciar. Controle total sobre os aplicativos instalados no seu dispositivo — use com cuidado.",
-            screenshots_title: "Capturas de Tela",
-            devices_title: "Dispositivos Suportados",
+            about_kicker: "O projeto",
+            about_title: "Feita para o Galaxy S21.",
+            what_is_custom_rom: "A Elite UI é uma ROM One UI feita pela comunidade para a família Galaxy S21 Exynos da Samsung. Ela traz software Galaxy mais recente para um hardware conhecido, com mudanças guiadas por quem usa o sistema.",
+            what_is_elite_ui: "Do Glaze UX e recursos de Galaxy AI aos controles da câmera e ajustes de kernel, cada versão busca equilibrar o uso diário com a liberdade de personalizar o aparelho. Os recursos variam conforme o dispositivo e a versão.",
+            features_kicker: "Um tour guiado",
+            features_title: "Veja o que muda no dia a dia.",
+            features_intro: "Conheça quatro partes da experiência Elite UI no Galaxy S21.",
+            features_tablist_label: "Explore o Elite UI por categoria",
+            feature_tab_interface: "Interface",
+            feature_tab_camera: "Câmera",
+            feature_tab_performance: "Desempenho",
+            feature_tab_control: "Controle",
+            feature_interface_title: "One UI com identidade própria.",
+            feature_interface_desc: "Glaze UX refina desfoques, ícones e animações; ferramentas selecionadas de Galaxy AI oferecem novas maneiras de fazer as coisas. A disponibilidade varia por dispositivo e versão.",
+            feature_camera_title: "Mais liberdade para criar a sua foto.",
+            feature_camera_desc: "Acesso ampliado a Camera2 e RAW, controles Pro para a teleobjetiva e Pro Video até 4K a 120 fps. As opções variam por aparelho e câmera.",
+            feature_performance_title: "Ajustes feitos para o Exynos 2100.",
+            feature_performance_desc: "Floppy Kernel e Elite UI Settings reúnem modos de desempenho, temperaturas, memória e bateria. Os dados mostram o comportamento do sistema; os resultados variam com o uso.",
+            feature_control_title: "Mais opções para deixar o celular com a sua cara.",
+            feature_control_desc: "KernelSU, ferramentas de privacidade e Elite App Manager oferecem opções para usuários avançados. A compatibilidade com apps de terceiros depende de cada app e configuração.",
+            feature_gallery_link: "Veja telas reais",
+            feature_visual_interface: "Painel rápido renovado",
+            feature_visual_camera: "Pro Video",
+            feature_visual_performance: "Benchmark do sistema",
+            feature_visual_control: "Elite UI Settings",
+            screenshots_kicker: "No aparelho",
+            screenshots_title: "De perto.",
+            screenshots_intro: "Telas reais da versão atual, capturadas em dispositivos Galaxy compatíveis.",
+            devices_kicker: "Encontre sua versão",
+            devices_title: "Versões por aparelho",
+            devices_intro: "Confira o código do aparelho e o status da versão antes de baixar. Os builds não são intercambiáveis.",
             credits: "Créditos a Tizziano Provenzano 'elite', SAMSUNG, ExtremeROM, Ronoa Enzo🇦🇷, Ravindu🇱🇰, Orangecat🇹🇭, oevrik🇷🇺, ExtremeXT🇷🇴, Luminance🇻🇳, FPSensor🇦🇷, Flopster🇦🇷, Pritam🇮🇳, Matteo🇮🇹, Pablo🇦🇷, Nico Lopez🇦🇷, LZTEAMPROJECT🇧🇷",
-            install_steps_title: "Passos de Instalação",
-            disclaimer_title: "Aviso Legal",
-            disclaimer_1: "Sua garantia agora é nula.",
-            disclaimer_2: "Não nos responsabilizamos por dispositivos brickados, cartões SD mortos, guerra termonuclear ou você ser demitido porque o aplicativo de alarme falhou.",
-            disclaimer_3: "Por favor, pesquise antes se tiver alguma dúvida sobre como instalar esta ROM antes de flasheá-la!",
-            disclaimer_4: "VOCÊ está escolhendo fazer essas modificações e, se apontar o dedo para nós por bagunçar seu dispositivo, nós vamos rir de você. MUITO!",
-            bootloader_title: "Desbloqueio do Bootloader",
-            bootloader_step1: "Ative as Opções de Desenvolvedor nas configurações.",
-            bootloader_step2: "Conecte o telefone ao PC.",
-            bootloader_step3: "Mantenha pressionados os botões de aumentar e diminuir volume.",
-            bootloader_step4: "Agora mantenha pressionado o botão de aumentar volume para entrar no Modo de Desbloqueio do Bootloader.",
-            bootloader_step5: "Pressione vol + para desbloquear o bootloader.",
-            rom_install_title: "Passos de Instalação da ROM",
-            rom_install_step1: "Certifique-se de estar no firmware de fábrica mais recente (verifique no SamFW).",
-            rom_install_step2: "Certifique-se de que o seu Bootloader OEM está Desbloqueado.",
-            rom_install_step3: "Baixe o OFOX/TWRP, VBmeta.img.",
-            rom_install_step4: "Coloque o dispositivo no Modo Download.",
-            rom_install_step5: "Carregue o arquivo TAR do OFOX/TWRP no Odin (AP) e desmarque o Auto Reboot.",
-            rom_install_step6: "Force a reinicialização segurando POWER + Vol Para Baixo.",
-            rom_install_step7: "Enquanto estiver no OFOX/TWRP, vá para Wipe -> Advanced e limpe todas as partições.",
-            rom_install_step8: "Coloque o OFOX/TWRP no modo Sideload.",
-            rom_install_step9: "Faça o sideload da ROM do computador:",
-            rom_install_step10: "Antes de reiniciar, vá em wipe e formate os dados.",
-            rom_install_step11: "Reinicie e aproveite!",
+            install_kicker: "Antes de instalar",
+            install_steps_title: "Guia de instalação",
+            install_intro: "Antes de começar, confira o status da versão, os pré-requisitos e os problemas conhecidos do seu modelo.",
+            install_device_title: "Use o guia do seu aparelho",
+            install_device_copy: "Cada versão tem requisitos próprios de recovery, firmware e limpeza de dados. Siga o guia publicado para a versão exata do seu aparelho.",
+            install_device_link: "Abrir o canal de lançamentos",
+            disclaimer_title: "Antes de começar",
+            disclaimer_1: "Instalar firmware não oficial pode acionar permanentemente o Knox Warranty Bit, desativar alguns serviços Knox e afetar a garantia.",
+            disclaimer_2: "Um arquivo incorreto ou uma etapa esquecida pode apagar dados ou impedir o aparelho de iniciar.",
+            disclaimer_3: "Faça backup dos dados e confirme o modelo, o firmware e as notas da versão antes de começar.",
+            disclaimer_4: "Você é responsável pelas alterações que fizer no seu aparelho.",
+            changelog_kicker: "O que mudou",
             changelog_title: "Registro de Alterações",
             view_changelog_button: "<i class='fas fa-clock-rotate-left'></i> Ver Registro Completo →",
             join_vip_button: "⭐ Entrar no VIP",
@@ -584,28 +596,54 @@ document.addEventListener('DOMContentLoaded', () => {
             vip_paypal_modal_desc: "PayPal é um método de pagamento universal, mas não é o recomendado: devido às taxas, todos os preços abaixo já incluem um acréscimo de 16%.",
             vip_paypal_accept_btn: "Aceitar e continuar a transação",
             vip_paypal_cancel_btn: "Cancelar",
-            menu_section_navigate: "Navegação",
+            menu_section_shortcuts: "Atalhos",
+            menu_section_explore: "Explorar",
             menu_section_community: "Comunidade",
-            menu_home: "Início",
+            menu_builds: "Ver builds por aparelho",
+            menu_releases: "Notas de lançamento",
+            menu_features: "Visão geral da ROM",
             menu_install_guide: "Guia de Instalação",
-            menu_back_top: "Voltar ao Topo",
-            menu_vip_title: "Assinatura VIP",
-            menu_vip_blurb: "Dispositivos exclusivos, suporte prioritário &amp; mais"
+            menu_community_copy: "Novidades da versão e ajuda da comunidade.",
+            menu_release_status: "Android 16 · One UI 8.5",
+            menu_language: "Idioma",
+            menu_nav_label: "Navegação para celular",
+            menu_primary_label: "Navegação principal",
+            menu_quicklinks_label: "Atalhos rápidos",
+            menu_open: "Menu",
+            menu_close: "Fechar menu"
         }
     };
 
     let currentLanguage = 'en';
-    let typewriterTimeout; 
 
     const setLanguage = (lang) => {
         document.documentElement.lang = lang;
         document.querySelectorAll('[data-translate]').forEach(el => {
             const key = el.getAttribute('data-translate');
             if (translations[lang]?.[key]) {
-                el.innerHTML = translations[lang][key]; 
+                el.innerHTML = translations[lang][key];
             }
         });
-        initTypewriter();
+        document.querySelectorAll('[data-translate-aria]').forEach(el => {
+            const key = el.getAttribute('data-translate-aria');
+            if (translations[lang]?.[key]) el.setAttribute('aria-label', translations[lang][key]);
+        });
+        document.querySelectorAll('.lang-option').forEach(option => {
+            const isActive = option.getAttribute('data-value') === lang;
+            option.classList.toggle('active', isActive);
+            option.setAttribute('aria-pressed', String(isActive));
+        });
+
+        const menuIsOpen = document.getElementById('hamburger-btn')?.getAttribute('aria-expanded') === 'true';
+        const menuLabel = translations[lang]?.[menuIsOpen ? 'menu_close' : 'menu_open'];
+        const menuButton = document.getElementById('hamburger-btn');
+        const menuButtonText = document.getElementById('hamburger-label');
+        const menuCloseButton = document.getElementById('mobile-menu-close');
+        if (menuLabel && menuButton) menuButton.setAttribute('aria-label', menuLabel);
+        if (menuLabel && menuButtonText) menuButtonText.textContent = menuLabel;
+        if (menuCloseButton && translations[lang]?.menu_close) {
+            menuCloseButton.setAttribute('aria-label', translations[lang].menu_close);
+        }
     };
 
     // =============================================
@@ -620,8 +658,9 @@ document.addEventListener('DOMContentLoaded', () => {
         // Toggle Dropdown
         langMenuBtn.addEventListener('click', (e) => {
             e.stopPropagation();
-            langDropdown.classList.toggle('show');
-            langMenuBtn.classList.toggle('active');
+            const isOpen = langDropdown.classList.toggle('show');
+            langMenuBtn.classList.toggle('active', isOpen);
+            langMenuBtn.setAttribute('aria-expanded', String(isOpen));
         });
 
         // Close when clicking outside
@@ -629,6 +668,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!langDropdown.contains(e.target) && e.target !== langMenuBtn) {
                 langDropdown.classList.remove('show');
                 langMenuBtn.classList.remove('active');
+                langMenuBtn.setAttribute('aria-expanded', 'false');
             }
         });
 
@@ -639,7 +679,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 
                 // Update active states across every duplicate (top dropdown + drawer)
                 langOptions.forEach(opt => {
-                    opt.classList.toggle('active', opt.getAttribute('data-value') === lang);
+                    const isActive = opt.getAttribute('data-value') === lang;
+                    opt.classList.toggle('active', isActive);
+                    opt.setAttribute('aria-pressed', String(isActive));
                 });
                 
                 // Update Button Text
@@ -648,6 +690,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 // Close Menu
                 langDropdown.classList.remove('show');
                 langMenuBtn.classList.remove('active');
+                langMenuBtn.setAttribute('aria-expanded', 'false');
                 
                 // Fire translation
                 currentLanguage = lang;
@@ -656,51 +699,6 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // =============================================
-    //  TYPEWRITER ANIMATION
-    // =============================================
-    const initTypewriter = () => {
-        const subtitleEl = document.getElementById('hero-subtitle');
-        if (!subtitleEl) return;
-        
-        clearTimeout(typewriterTimeout); 
-        
-        const phrases = translations[currentLanguage].subtitle_phrases;
-        let phraseIdx = 0;
-        let charIdx = 0;
-        let deleting = false;
-
-        subtitleEl.innerHTML = '<span class="typed-cursor"></span>';
-
-        const type = () => {
-            const currentPhrase = phrases[phraseIdx];
-            const cursor = '<span class="typed-cursor"></span>';
-
-            if (!deleting) {
-                charIdx++;
-                subtitleEl.innerHTML = currentPhrase.substring(0, charIdx) + cursor;
-                if (charIdx === currentPhrase.length) {
-                    deleting = true;
-                    typewriterTimeout = setTimeout(type, 2200);
-                    return;
-                }
-                typewriterTimeout = setTimeout(type, 42);
-            } else {
-                charIdx--;
-                subtitleEl.innerHTML = currentPhrase.substring(0, charIdx) + cursor;
-                if (charIdx === 0) {
-                    deleting = false;
-                    phraseIdx = (phraseIdx + 1) % phrases.length;
-                    typewriterTimeout = setTimeout(type, 400);
-                    return;
-                }
-                typewriterTimeout = setTimeout(type, 20);
-            }
-        };
-
-        typewriterTimeout = setTimeout(type, 800);
-    };
-
     setLanguage(currentLanguage);
 
     // =============================================
@@ -708,49 +706,79 @@ document.addEventListener('DOMContentLoaded', () => {
     // =============================================
     const hamburgerBtn = document.getElementById('hamburger-btn');
     const mobileMenu = document.getElementById('mobile-menu');
-
     const mobileOverlay = document.getElementById('mobile-overlay');
+    const mobileMenuCloseBtn = document.getElementById('mobile-menu-close');
 
-    const closeMobileMenu = () => {
-        hamburgerBtn && hamburgerBtn.classList.remove('open');
-        mobileMenu && mobileMenu.classList.remove('active');
-        mobileOverlay && mobileOverlay.classList.remove('active');
-        document.body.style.overflow = '';
+    const setMobileMenuOpen = (isOpen, restoreFocus = false) => {
+        if (!hamburgerBtn || !mobileMenu) return;
+        hamburgerBtn.classList.toggle('open', isOpen);
+        hamburgerBtn.setAttribute('aria-expanded', String(isOpen));
+        mobileMenu.classList.toggle('active', isOpen);
+        mobileMenu.setAttribute('aria-hidden', String(!isOpen));
+        mobileMenu.inert = !isOpen;
+        mobileOverlay?.classList.toggle('active', isOpen);
+        mobileOverlay?.setAttribute('aria-hidden', String(!isOpen));
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+
+        const menuLabel = translations[currentLanguage]?.[isOpen ? 'menu_close' : 'menu_open'];
+        const menuButtonText = document.getElementById('hamburger-label');
+        if (menuLabel) {
+            hamburgerBtn.setAttribute('aria-label', menuLabel);
+            if (menuButtonText) menuButtonText.textContent = menuLabel;
+            if (mobileMenuCloseBtn) mobileMenuCloseBtn.setAttribute('aria-label', translations[currentLanguage].menu_close);
+        }
+
+        if (isOpen) {
+            requestAnimationFrame(() => mobileMenuCloseBtn?.focus());
+        } else if (restoreFocus) {
+            hamburgerBtn.focus();
+        }
     };
 
     if (hamburgerBtn && mobileMenu) {
         hamburgerBtn.addEventListener('click', () => {
-            const isOpen = mobileMenu.classList.contains('active');
-            if (isOpen) {
-                closeMobileMenu();
-            } else {
-                hamburgerBtn.classList.add('open');
-                mobileMenu.classList.add('active');
-                mobileOverlay && mobileOverlay.classList.add('active');
-                document.body.style.overflow = 'hidden';
-            }
+            const isOpen = hamburgerBtn.getAttribute('aria-expanded') === 'true';
+            setMobileMenuOpen(!isOpen);
             if (langDropdown && langDropdown.classList.contains('show')) {
                 langDropdown.classList.remove('show');
                 langMenuBtn.classList.remove('active');
+                langMenuBtn.setAttribute('aria-expanded', 'false');
             }
         });
 
-        if (mobileOverlay) {
-            mobileOverlay.addEventListener('click', closeMobileMenu);
-        }
+        mobileMenuCloseBtn?.addEventListener('click', () => setMobileMenuOpen(false, true));
+        mobileOverlay?.addEventListener('click', () => setMobileMenuOpen(false, true));
 
-        const navMenuTopBtn = document.getElementById('nav-menu-totop');
-        if (navMenuTopBtn) {
-            navMenuTopBtn.addEventListener('click', () => {
-                closeMobileMenu();
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            });
-        }
-
-        document.querySelectorAll('#mobile-menu a, #mobile-menu .nav-menu-totop').forEach(item => {
+        document.querySelectorAll('#mobile-menu a').forEach(item => {
             item.addEventListener('click', () => {
-                if (window.innerWidth <= 768) closeMobileMenu();
+                if (window.innerWidth <= 768) setMobileMenuOpen(false, true);
             });
+        });
+
+        document.addEventListener('keydown', event => {
+            if (hamburgerBtn.getAttribute('aria-expanded') !== 'true') return;
+            if (event.key === 'Escape') {
+                event.preventDefault();
+                setMobileMenuOpen(false, true);
+                return;
+            }
+
+            if (event.key !== 'Tab') return;
+            const focusableItems = [...mobileMenu.querySelectorAll('a[href], button:not([disabled])')];
+            if (!focusableItems.length) return;
+            const first = focusableItems[0];
+            const last = focusableItems[focusableItems.length - 1];
+            if (event.shiftKey && (document.activeElement === first || !mobileMenu.contains(document.activeElement))) {
+                event.preventDefault();
+                last.focus();
+            } else if (!event.shiftKey && (document.activeElement === last || !mobileMenu.contains(document.activeElement))) {
+                event.preventDefault();
+                first.focus();
+            }
+        });
+
+        window.matchMedia('(min-width: 769px)').addEventListener('change', event => {
+            if (event.matches) setMobileMenuOpen(false);
         });
     }
 
@@ -787,12 +815,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 
                 // Auto-close mobile menus if they are open while scrolling down
                 if (window.innerWidth <= 768 && mobileMenu && mobileMenu.classList.contains('active')) {
-                    hamburgerBtn.classList.remove('open');
-                    mobileMenu.classList.remove('active');
+                    setMobileMenuOpen(false);
                 }
                 if (langDropdown && langDropdown.classList.contains('show')) {
                     langDropdown.classList.remove('show');
                     langMenuBtn.classList.remove('active');
+                    langMenuBtn.setAttribute('aria-expanded', 'false');
                 }
             } else if (scrollTop < lastScrollTop) {
                 // User is scrolling up -> Show header
@@ -801,6 +829,46 @@ document.addEventListener('DOMContentLoaded', () => {
             
             lastScrollTop = scrollTop <= 0 ? 0 : scrollTop; // Prevent negative values on mobile bounce
         }, { passive: true });
+    }
+
+    // =============================================
+    //  FEATURE EXPLORER
+    // =============================================
+    const featureExplorer = document.querySelector('[data-feature-explorer]');
+    if (featureExplorer) {
+        const featureTabs = [...featureExplorer.querySelectorAll('[data-feature-tab]')];
+        const featurePanels = [...featureExplorer.querySelectorAll('[data-feature-panel]')];
+
+        const activateFeature = (name, moveFocus = false) => {
+            featureTabs.forEach(tab => {
+                const isActive = tab.dataset.featureTab === name;
+                tab.classList.toggle('active', isActive);
+                tab.setAttribute('aria-selected', String(isActive));
+                tab.tabIndex = isActive ? 0 : -1;
+                if (isActive && moveFocus) tab.focus();
+            });
+
+            featurePanels.forEach(panel => {
+                const isActive = panel.dataset.featurePanel === name;
+                panel.hidden = !isActive;
+                panel.classList.toggle('active', isActive);
+            });
+        };
+
+        featureTabs.forEach((tab, index) => {
+            tab.addEventListener('click', () => activateFeature(tab.dataset.featureTab));
+            tab.addEventListener('keydown', event => {
+                let nextIndex = index;
+                if (event.key === 'ArrowRight' || event.key === 'ArrowDown') nextIndex = (index + 1) % featureTabs.length;
+                else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') nextIndex = (index - 1 + featureTabs.length) % featureTabs.length;
+                else if (event.key === 'Home') nextIndex = 0;
+                else if (event.key === 'End') nextIndex = featureTabs.length - 1;
+                else return;
+
+                event.preventDefault();
+                activateFeature(featureTabs[nextIndex].dataset.featureTab, true);
+            });
+        });
     }
 
     // =============================================
@@ -827,17 +895,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }, { passive: true });
     }
 
-    const revealObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('revealed');
-                revealObserver.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-    
     // VIP member count is fetched and updated by vip.js via updateIndexCounter().
 
     // =============================================
@@ -912,10 +969,10 @@ document.addEventListener('DOMContentLoaded', () => {
     //  CAROUSEL LOGIC
     // =============================================
     function setupCarousel(carouselContainer) {
-        const grid = carouselContainer.querySelector('.features-grid, .screenshots-grid, .screenshots-grid-desktop');
-        const prevBtn = carouselContainer.querySelector('.prev, .features-prev, .desktop-prev');
-        const nextBtn = carouselContainer.querySelector('.next, .features-next, .desktop-next');
-        const items = grid ? grid.querySelectorAll('.feature-card, .screenshot-item') : [];
+        const grid = carouselContainer.querySelector('.screenshots-grid, .screenshots-grid-desktop');
+        const prevBtn = carouselContainer.querySelector('.prev, .desktop-prev');
+        const nextBtn = carouselContainer.querySelector('.next, .desktop-next');
+        const items = grid ? grid.querySelectorAll('.screenshot-item') : [];
 
         if (!grid || !prevBtn || !nextBtn || items.length === 0) return;
 
@@ -924,7 +981,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         function updateItemsInView() {
             if (window.innerWidth > 768) {
-                itemsInView = carouselContainer.matches('.carousel-container-desktop, .carousel-container-features') ? 3 : 1;
+                itemsInView = carouselContainer.matches('.carousel-container-desktop') ? 3 : 1;
             } else {
                 itemsInView = 1;
             }
@@ -935,12 +992,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (currentIndex > (totalItems - itemsInView)) currentIndex = 0;
             if (currentIndex < 0) currentIndex = totalItems - itemsInView;
 
-            let itemWidthPercentage = 100 / itemsInView;
-            if (window.innerWidth <= 768 && carouselContainer.matches('.carousel-container-features')) {
-                itemWidthPercentage = 100;
-            }
-
-            grid.style.transform = `translateX(${-currentIndex * itemWidthPercentage}%)`;
+            grid.style.transform = `translateX(${-currentIndex * (100 / itemsInView)}%)`;
         }
 
         nextBtn.addEventListener('click', () => { currentIndex++; updateCarousel(); });
@@ -951,14 +1003,14 @@ document.addEventListener('DOMContentLoaded', () => {
         updateCarousel();
     }
 
-    document.querySelectorAll('.carousel-container-features, .carousel-container-desktop, .carousel-container').forEach(c => {
+    document.querySelectorAll('.carousel-container-desktop, .carousel-container').forEach(c => {
         if (c) setupCarousel(c);
     });
 
     // =============================================
     //  TOUCH SWIPE FOR CAROUSELS
     // =============================================
-    document.querySelectorAll('.carousel-container-features, .carousel-container-desktop, .carousel-container').forEach(container => {
+    document.querySelectorAll('.carousel-container-desktop, .carousel-container').forEach(container => {
         let touchStartX = 0;
         let touchEndX = 0;
         const MIN_SWIPE = 40;
@@ -971,8 +1023,8 @@ document.addEventListener('DOMContentLoaded', () => {
             touchEndX = e.changedTouches[0].clientX;
             const delta = touchStartX - touchEndX;
             if (Math.abs(delta) < MIN_SWIPE) return;
-            const nextBtn = container.querySelector('.next, .features-next, .desktop-next');
-            const prevBtn = container.querySelector('.prev, .features-prev, .desktop-prev');
+            const nextBtn = container.querySelector('.next, .desktop-next');
+            const prevBtn = container.querySelector('.prev, .desktop-prev');
             if (delta > 0) nextBtn && nextBtn.click();
             else prevBtn && prevBtn.click();
         }, { passive: true });

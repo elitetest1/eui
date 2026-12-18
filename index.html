@@ -4,118 +4,176 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="dark">
-    <meta name="description" content="Elite UI - Samsung Galaxy custom rom">
-    <title>Elite UI - rom for S21 S21+ S21 Ultra </title>
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Elite UI is a community-built One UI ROM for the Exynos Galaxy S21 series. Explore supported devices, release notes and project updates.">
+    <title>Elite UI | One UI ROM for Galaxy S21</title>
+    <link rel="canonical" href="https://elitetest1.github.io/eui/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Elite UI">
+    <meta property="og:title" content="Elite UI | One UI ROM for Galaxy S21">
+    <meta property="og:description" content="A community-built One UI ROM for the Exynos Galaxy S21 series. Explore supported devices, release notes and project updates.">
+    <meta property="og:url" content="https://elitetest1.github.io/eui/">
+    <meta property="og:image" content="https://elitetest1.github.io/eui/assets/social-preview.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Elite UI, a community-built One UI ROM for the Galaxy S21 series">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Elite UI | One UI ROM for Galaxy S21">
+    <meta name="twitter:description" content="A community-built One UI ROM for the Exynos Galaxy S21 series.">
+    <meta name="twitter:image" content="https://elitetest1.github.io/eui/assets/social-preview.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Elite UI",
+          "url": "https://elitetest1.github.io/eui/"
+        },
+        {
+          "@type": "Organization",
+          "name": "Elite UI",
+          "url": "https://elitetest1.github.io/eui/",
+          "logo": "https://elitetest1.github.io/eui/assets/logo.png"
+        }
+      ]
+    }
+    </script>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
 </head>
-<body>
-
-<div class="glaze-orbs" aria-hidden="true">
-    <span class="orb orb-red"></span>
-    <span class="orb orb-gold"></span>
-    <span class="orb orb-red-2"></span>
-</div>
+<body class="launch-page">
 
 <div id="scroll-progress"></div>
-<div class="mobile-overlay" id="mobile-overlay"></div>
+<div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
 <button id="back-to-top" aria-label="Back to top">↑</button>
 
-<nav class="navbar" id="navbar">
+<header class="navbar" id="navbar">
     <div class="container">
-        <a href="#" class="logo"><img src="assets/logo.svg" alt="" class="logo-mark">Elite UI</a>
+        <a href="#" class="logo"><img src="assets/logo.png" alt="" class="logo-mark">Elite UI</a>
         
         <div class="nav-right-section">
-            <div class="nav-menu" id="mobile-menu">
-                <div class="nav-menu-header">
-                    <div class="nav-menu-brand">
-                        <span class="nav-menu-logo">Elite UI</span>
-                        <span class="nav-menu-tag">OneUI 8.5 Custom ROM</span>
-                    </div>
-                </div>
-
-                <div class="nav-menu-scroll">
-                    <div class="nav-menu-section">
-                        <span class="nav-menu-section-label" data-translate="menu_section_navigate">Navigate</span>
-                        <a href="#" class="nav-menu-link"><i class="fas fa-house"></i><span data-translate="menu_home">Home</span></a>
-                        <a href="#features" class="nav-menu-link"><i class="fas fa-star"></i><span data-translate="features_link">Features</span></a>
-                        <a href="#screenshots" class="nav-menu-link"><i class="fas fa-images"></i><span data-translate="screenshots_link">Screenshots</span></a>
-                        <a href="#devices" class="nav-menu-link"><i class="fas fa-mobile-screen-button"></i><span data-translate="devices_link">Supported Devices</span></a>
-                        <a href="#install-guide" class="nav-menu-link"><i class="fas fa-download"></i><span data-translate="menu_install_guide">Install Guide</span></a>
-                        <a href="changelog.html" class="nav-menu-link"><i class="fas fa-clock-rotate-left"></i><span data-translate="changelog_title">Changelog</span></a>
-                        <a href="vip.html" class="nav-menu-link nav-vip-flat"><span data-translate="vip_link">VIP</span></a>
-                    </div>
-
-                    <a href="vip.html" class="nav-menu-vip-card">
-                        <div class="nav-menu-vip-icon"><i class="fas fa-crown"></i></div>
-                        <div class="nav-menu-vip-text">
-                            <span class="nav-menu-vip-title" data-translate="menu_vip_title">VIP Membership</span>
-                            <span class="nav-menu-vip-blurb" data-translate="menu_vip_blurb">Exclusive devices, faster support &amp; more</span>
-                        </div>
-                        <i class="fas fa-chevron-right nav-menu-vip-arrow"></i>
-                    </a>
-
-                    <div class="nav-menu-section">
-                        <span class="nav-menu-section-label" data-translate="menu_section_community">Community</span>
-                        <a href="https://t.me/eliteui" target="_blank" class="nav-menu-link"><i class="fab fa-telegram"></i><span data-translate="telegram_button">Telegram</span></a>
-                        <button type="button" class="nav-menu-link nav-menu-totop" id="nav-menu-totop"><i class="fas fa-arrow-up"></i><span data-translate="menu_back_top">Back to Top</span></button>
-                    </div>
-                </div>
-
-                <div class="nav-menu-footer">
-                    <div class="nav-menu-langs">
-                        <button class="lang-option active" data-value="en">EN</button>
-                        <button class="lang-option" data-value="es">ES</button>
-                        <button class="lang-option" data-value="hi">HI</button>
-                        <button class="lang-option" data-value="pt">PT</button>
-                    </div>
-                    <p class="nav-menu-footer-text">Elite UI &copy; 2026</p>
-                </div>
-            </div>
+            <nav class="desktop-nav" aria-label="Primary navigation" data-translate-aria="menu_primary_label">
+                <a href="#features" data-translate="features_link">Features</a>
+                <a href="#screenshots" data-translate="screenshots_link">Screenshots</a>
+                <a href="#devices" data-translate="devices_link">Devices</a>
+                <a href="#install-guide" data-translate="menu_install_guide">Install Guide</a>
+                <a href="changelog.html" data-translate="changelog_title">Changelog</a>
+                <a href="vip.html" class="desktop-nav-vip" data-translate="vip_link">VIP</a>
+            </nav>
 
             <div class="nav-controls">
                 <div class="lang-wrapper">
-                    <button id="lang-menu-btn" class="lang-btn" aria-label="Select language">
+                    <button id="lang-menu-btn" class="lang-btn" type="button" aria-label="Select language" data-translate-aria="menu_language" aria-expanded="false" aria-controls="lang-dropdown">
                         <i class="fas fa-globe"></i> <span class="current-lang">EN</span>
                     </button>
-                    <div id="lang-dropdown" class="lang-dropdown">
-                        <button class="lang-option active" data-value="en">English</button>
-                        <button class="lang-option" data-value="es">Español</button>
-                        <button class="lang-option" data-value="hi">हिन्दी</button>
-                        <button class="lang-option" data-value="pt">Português</button>
+                    <div id="lang-dropdown" class="lang-dropdown" role="group" aria-label="Language" data-translate-aria="menu_language">
+                        <button class="lang-option active" type="button" data-value="en" aria-pressed="true">English</button>
+                        <button class="lang-option" type="button" data-value="es" aria-pressed="false">Español</button>
+                        <button class="lang-option" type="button" data-value="hi" aria-pressed="false">हिन्दी</button>
+                        <button class="lang-option" type="button" data-value="pt" aria-pressed="false">Português</button>
                     </div>
                 </div>
 
-                <button class="hamburger" id="hamburger-btn" aria-label="Menu">
-                    <span></span><span></span><span></span>
+                <button class="hamburger" id="hamburger-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="hamburger-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+                    <span id="hamburger-label">Menu</span>
                 </button>
             </div>
+        </div>
+    </div>
+</header>
+
+<nav class="nav-menu" id="mobile-menu" aria-label="Mobile navigation" data-translate-aria="menu_nav_label" aria-hidden="true" inert>
+    <div class="nav-menu-header">
+        <div class="nav-menu-brand">
+            <span class="nav-menu-logo">Elite UI</span>
+            <span class="nav-menu-tag" data-translate="menu_release_status">Android 16 · One UI 8.5</span>
+        </div>
+        <button class="nav-menu-close" id="mobile-menu-close" type="button" aria-label="Close menu">
+            <i class="fas fa-xmark" aria-hidden="true"></i>
+        </button>
+    </div>
+
+    <div class="nav-menu-scroll">
+        <section class="nav-menu-shortcuts" aria-label="Quick links" data-translate-aria="menu_quicklinks_label">
+            <h2 class="nav-menu-section-label" data-translate="menu_section_shortcuts">Shortcuts</h2>
+            <a href="#devices" class="nav-menu-shortcut nav-menu-build">
+                <i class="fas fa-mobile-screen-button" aria-hidden="true"></i>
+                <span data-translate="menu_builds">Find your device build</span>
+                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+            <a href="changelog.html" class="nav-menu-shortcut nav-menu-release">
+                <i class="fas fa-clock-rotate-left" aria-hidden="true"></i>
+                <span data-translate="menu_releases">Release notes</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </a>
+        </section>
+
+        <section class="nav-menu-section">
+            <h2 class="nav-menu-section-label" data-translate="menu_section_explore">Explore</h2>
+            <a href="#features" class="nav-menu-link"><i class="fas fa-layer-group" aria-hidden="true"></i><span data-translate="menu_features">ROM overview</span></a>
+            <a href="#screenshots" class="nav-menu-link"><i class="fas fa-images" aria-hidden="true"></i><span data-translate="screenshots_link">Screenshots</span></a>
+            <a href="#install-guide" class="nav-menu-link"><i class="fas fa-list-check" aria-hidden="true"></i><span data-translate="menu_install_guide">Install guide</span></a>
+            <a href="vip.html" class="nav-menu-link"><i class="fas fa-crown" aria-hidden="true"></i><span data-translate="vip_link">VIP</span></a>
+        </section>
+
+        <section class="nav-menu-community">
+            <div>
+                <h2 data-translate="menu_section_community">Community</h2>
+                <p data-translate="menu_community_copy">Release updates and help from the community.</p>
+            </div>
+            <a href="https://t.me/eliteui" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-telegram" aria-hidden="true"></i>
+                <span data-translate="telegram_button">Telegram</span>
+                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+        </section>
+    </div>
+
+    <div class="nav-menu-footer">
+        <span class="nav-menu-language-label" data-translate="menu_language">Language</span>
+        <div class="nav-menu-langs" role="group" aria-label="Language" data-translate-aria="menu_language">
+            <button type="button" class="lang-option active" data-value="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-option" data-value="es" aria-pressed="false">ES</button>
+            <button type="button" class="lang-option" data-value="hi" aria-pressed="false">HI</button>
+            <button type="button" class="lang-option" data-value="pt" aria-pressed="false">PT</button>
         </div>
     </div>
 </nav>
 
 <header class="hero">
-    <div class="hero-glow"></div>
-        <div class="hero-scroll-hint"><div class="scroll-dot"></div><span>scroll</span></div>
-    <div class="container">
-        <div class="hero-badge" data-translate="hero_badge">One UI 8.5 — Now Available</div>
-        <h1 class="main-title">
-            <img src="assets/logo.svg" alt="" class="main-title-logo">
-            <span class="main-title-text" data-translate="main_title">Elite <span>UI</span></span>
-        </h1>
-        <p class="subtitle" id="hero-subtitle"></p>
-        <div class="hero-buttons-container">
-            <a href="#devices" class="cta-button" data-translate="download_button">View Devices</a>
-            <a href="vip.html" class="cta-button vip-btn" data-translate="join_vip_button">Join VIP</a>
-            <a href="https://t.me/eliteui" target="_blank" class="cta-button-secondary" data-translate="telegram_button">
-                <i class="fab fa-telegram"></i> Telegram
-            </a>
-            <a href="https://t.me/eliteui/2487" target="_blank" class="cta-button-secondary" data-translate="donations_button">Donations</a>
+    <div class="container hero-layout">
+        <div class="hero-copy">
+            <p class="hero-kicker" data-translate="hero_kicker">Elite UI / Galaxy S21 series</p>
+            <div class="hero-badge" data-translate="hero_badge">The next release is in development</div>
+            <h1 class="main-title">
+                <span class="main-title-text" data-translate="main_title">One UI,<br><span>made personal.</span></span>
+            </h1>
+            <p class="subtitle" data-translate="hero_intro">A community-built One UI ROM for the Galaxy S21 family. Follow along for release news and device availability.</p>
+            <div class="hero-buttons-container">
+                <a href="#devices" class="cta-button" data-translate="download_button">Explore supported devices</a>
+                <a href="https://t.me/eliteui" target="_blank" rel="noopener noreferrer" class="cta-button-secondary"><i class="fab fa-telegram" aria-hidden="true"></i><span data-translate="hero_follow_button">Follow release news</span></a>
+            </div>
+            <p class="hero-footnote" data-translate="hero_footnote">For Exynos Galaxy S21 · Android 16 · One UI 8.5 base</p>
         </div>
+        <figure class="hero-preview">
+            <div class="hero-preview-shell">
+                <img src="images/screenshot3.jpg" alt="Elite UI quick settings interface on a Galaxy phone" width="576" height="1280" fetchpriority="high" decoding="async" class="hero-preview-image">
+            </div>
+            <figcaption class="hero-preview-caption">
+                <span class="preview-index">01 / 04</span>
+                <span class="preview-caption-copy"><strong data-translate="preview_title">Everyday controls, considered.</strong><small data-translate="preview_caption">A closer look at the Elite UI quick panel.</small></span>
+                <span class="preview-device">EXYNOS 2100</span>
+            </figcaption>
+        </figure>
     </div>
 </header>
 
@@ -124,230 +182,55 @@
     <section class="stats-bar">
         <div class="container">
             <div class="stats-grid">
-                <div class="stat-item reveal">
+                <div class="stat-item">
                     <div class="stat-number" data-count="0">0</div>
                     <div class="stat-label" data-translate="stat_vip">VIP Members</div>
                 </div>
-                <div class="stat-item reveal reveal-delay-1">
-                    <div class="stat-number" data-count="4">0</div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="4">4</div>
                     <div class="stat-label" data-translate="stat_devices">Supported Devices</div>
                 </div>
-                <div class="stat-item reveal reveal-delay-2">
-                    <div class="stat-number" data-count="8">0</div>
-                    <div class="stat-label" data-translate="stat_features">Core Features</div>
+                <div class="stat-item">
+                    <div class="stat-number">16</div>
+                    <div class="stat-label" data-translate="stat_features">Android base</div>
                 </div>
-                <div class="stat-item reveal reveal-delay-3">
-                    <div class="stat-number" data-versions="1.0,1.1,1.5,2.0,2.1,2.5,3.0,3.1,4.0,4.1,5.0,5.1,5.1.1,6.0,6.1,6.1.1,7.0,8.0,8.5">0</div>
-                    <div class="stat-label" data-translate="stat_base">OneUI Base</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="about" class="about-section">
-        <div class="container">
-            <h2 class="section-title reveal" data-translate="about_title">What is Elite UI?</h2>
-            <div class="section-title-line reveal"></div>
-            <p class="about-description reveal" data-translate="what_is_custom_rom">A custom ROM based on One UI 8.5 is a modified version of Samsung's official software. It retains the core look and feel of One UI but adds new features, performance enhancements, and customizations that aren't available on the standard firmware.</p>
-            <p class="about-description reveal reveal-delay-1" data-translate="what_is_elite_ui">Elite UI is a custom firmware currently in development for Samsung Galaxy devices. It is engineered upon the latest version of Samsung's user experience and incorporates extra features and adjustments to deliver the best out-of-the-box performance and usability.</p>
-        </div>
-    </section>
-
-    <section id="features" class="features-section">
-        <div class="container">
-            <h2 class="section-title reveal" data-translate="features_title">Features</h2>
-            <div class="section-title-line reveal"></div>
-            <div class="carousel-container-features">
-                <div class="features-grid">
-                    <div class="feature-card reveal">
-                        <span class="feature-icon">🎨</span>
-                        <h3 data-translate="feature1_title">Glaze UX v1.0</h3>
-                        <p data-translate="feature1_desc">A brand-new design layer over One UI 8.5 — reworked icons, smoother animations, and a cleaner, more modern look across every screen.</p>
-                    </div>
-                    <div class="feature-card reveal reveal-delay-1">
-                        <span class="feature-icon">🤖</span>
-                        <h3 data-translate="feature2_title">Galaxy AI — S26 Series</h3>
-                        <p data-translate="feature2_desc">Full Galaxy AI ported from the S26 Series, a 3B-parameter NPU model, and the latest Samsung LLM — offline text tasks, live translation and summaries, no internet required.</p>
-                    </div>
-                    <div class="feature-card reveal reveal-delay-2">
-                        <span class="feature-icon">🛠️</span>
-                        <h3 data-translate="feature3_title">Elite UI Settings</h3>
-                        <p data-translate="feature3_desc">A powerful in-ROM control center: system monitor, performance modes, CPU/GPU temps, RAM monitor, battery stats, display tuning, and more — all in real time.</p>
-                    </div>
-                    <div class="feature-card reveal reveal-delay-1">
-                        <span class="feature-icon">📷</span>
-                        <h3 data-translate="feature4_title">Pro Camera — 4K 120fps</h3>
-                        <p data-translate="feature4_desc">Full Camera2API and RAW support on every lens. 4K 120fps in Pro Video mode. Pro Mode unlocked on the telephoto sensor.</p>
-                    </div>
-                    <div class="feature-card reveal reveal-delay-2">
-                        <span class="feature-icon">⚡</span>
-                        <h3 data-translate="feature5_title">Floppy Kernel</h3>
-                        <p data-translate="feature5_desc">Custom Floppy Kernel with Elite UI's own DVFS implementation, tuned for maximum battery life, stability, and peak performance on Exynos 2100.</p>
-                    </div>
-                    <div class="feature-card reveal reveal-delay-3">
-                        <span class="feature-icon">🔑</span>
-                        <h3 data-translate="feature6_title">Root-Friendly, Bank-App Safe</h3>
-                        <p data-translate="feature6_desc">KernelSU root hiding, Play Integrity Fix and a built-in Keybox Loader, all included by default — full root access without breaking your banking or streaming apps.</p>
-                    </div>
-                    <div class="feature-card reveal reveal-delay-1">
-                        <span class="feature-icon">🔒</span>
-                        <h3 data-translate="feature7_title">Extreme Privacy</h3>
-                        <p data-translate="feature7_desc">ATrace, graphics tracing and system logging fully disabled. Secure screenshot, absolute privacy mode, and screenshot/recording detection nuked.</p>
-                    </div>
-                    <div class="feature-card reveal reveal-delay-2">
-                        <span class="feature-icon">📦</span>
-                        <h3 data-translate="feature8_title">Elite App Manager</h3>
-                        <p data-translate="feature8_desc">Disable any system or user app in real-time, with no reboot needed. Full control over your device's installed software — handle with care.</p>
-                    </div>
-                </div>
-                <button class="carousel-button features-prev" id="featuresPrevBtn">&#10094;</button>
-                <button class="carousel-button features-next" id="featuresNextBtn">&#10095;</button>
-            </div>
-        </div>
-    </section>
-
-    <section id="screenshots" class="screenshots-section">
-        <div class="container">
-            <h2 class="section-title reveal" data-translate="screenshots_title">Screenshots</h2>
-            <div class="section-title-line reveal"></div>
-            <div class="carousel-container-desktop">
-                <div class="screenshots-grid-desktop">
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot1.jpg" alt="Screenshot 1" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot2.jpg" alt="Screenshot 2" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot3.jpg" alt="Screenshot 3" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot4.jpg" alt="Screenshot 4" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot5.jpg" alt="Screenshot 5" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot6.jpg" alt="Screenshot 6" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot7.jpg" alt="Screenshot 7" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot8.jpg" alt="Screenshot 8" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot9.jpg" alt="Screenshot 9" loading="lazy"></div></div>
-                </div>
-                <button class="carousel-button desktop-prev" id="desktopPrevBtn">&#10094;</button>
-                <button class="carousel-button desktop-next" id="desktopNextBtn">&#10095;</button>
-            </div>
-            <div class="carousel-container">
-                <div class="screenshots-grid">
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot1.jpg" alt="Screenshot 1" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot2.jpg" alt="Screenshot 2" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot3.jpg" alt="Screenshot 3" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot4.jpg" alt="Screenshot 4" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot5.jpg" alt="Screenshot 5" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot6.jpg" alt="Screenshot 6" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot7.jpg" alt="Screenshot 7" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot8.jpg" alt="Screenshot 8" loading="lazy"></div></div>
-                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot9.jpg" alt="Screenshot 9" loading="lazy"></div></div>
-                </div>
-                <button class="carousel-button prev">&#10094;</button>
-                <button class="carousel-button next">&#10095;</button>
-            </div>
-        </div>
-    </section>
-
-    <section class="vip-promo-section">
-        <div class="container">
-            <div class="vip-promo-card reveal">
-                <span class="vip-crown">👑</span>
-                <h2 class="vip-promo-title" data-translate="vip_promo_title">
-                    Go <span class="gold">VIP</span> — <span class="red">Elite</span> Access
-                </h2>
-                <p class="vip-promo-desc" data-translate="vip_promo_desc">
-                    Support the project and unlock exclusive builds, priority support, and the latest updates before anyone else.
-                </p>
-                <div class="vip-benefits-mini">
-                    <span class="vip-benefit-pill" data-translate="vip_pill_1">🚀 Beta Builds</span>
-                    <span class="vip-benefit-pill" data-translate="vip_pill_2">⚡ Instant Updates</span>
-                    <span class="vip-benefit-pill" data-translate="vip_pill_3">💬 Priority Support</span>
-                    <span class="vip-benefit-pill" data-translate="vip_pill_4">🗳️ Vote on Features</span>
-                    <span class="vip-benefit-pill" data-translate="vip_pill_5">🏆 VIP Rank</span>
-                </div>
-                <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
-                    <a href="vip.html" class="cta-button vip-btn" style="font-size:1rem; padding:15px 40px;" data-translate="vip_plans_btn">
-                        See VIP Plans — from $5
-                    </a>
-                    <a href="https://t.me/eliteui" target="_blank" class="cta-button-secondary" data-translate="join_community_btn">Join Community</a>
+                <div class="stat-item">
+                    <div class="stat-number">8.5</div>
+                    <div class="stat-label" data-translate="stat_base">One UI base</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="install-guide" class="install-steps-section">
-        <div class="container">
-            <h2 class="section-title reveal" data-translate="install_steps_title">Install Steps</h2>
-            <div class="section-title-line reveal"></div>
-
-            <h3 class="reveal" data-translate="disclaimer_title">Disclaimer</h3>
-            <div class="disclaimer-box reveal">
-                <ul>
-                    <li data-translate="disclaimer_1">Your warranty is now void.</li>
-                    <li data-translate="disclaimer_2">We are not responsible for bricked devices, dead SD cards, thermonuclear war, or you getting fired because the alarm app failed.</li>
-                    <li data-translate="disclaimer_3">Please do some research if you have any concerns about flashing this ROM before flashing it!</li>
-                    <li data-translate="disclaimer_4">YOU are choosing to make these modifications, and if you point the finger at us for messing up your device, we will laugh at you. HARD!</li>
-                </ul>
-            </div>
-
-            <h3 class="reveal" data-translate="bootloader_title">Bootloader unlocking</h3>
-            <ol class="reveal">
-                <li data-translate="bootloader_step1">Enable Developer options in settings.</li>
-                <li data-translate="bootloader_step2">Plug the phone to the PC.</li>
-                <li data-translate="bootloader_step3">Keep pressing the button of volumen up and volumen down.</li>
-                <li data-translate="bootloader_step4">Now keep pressed up button to get in Bootloader Unlock Mode.</li>
-                <li data-translate="bootloader_step5">Press vol + to unlock bootloader.</li>
-            </ol>
-
-            <h3 class="reveal" data-translate="rom_install_title">ROM Install Steps</h3>
-            <ol class="reveal">
-                <li data-translate="rom_install_step1">Make sure you're on the latest Stock firmware (Check on SamFW).</li>
-                <li data-translate="rom_install_step2">Make sure your OEM Bootloader is Unlocked.</li>
-                <li data-translate="rom_install_step3">Download OFOX/TWRP, VBmeta.img.</li>
-                <li data-translate="rom_install_step4">Put device in Download Mode.</li>
-                <li data-translate="rom_install_step5">Load OFOX/TWRP TAR file in AP, and under Odin Options, untick Auto Reboot.</li>
-                <li data-translate="rom_install_step6">Force reboot by holding POWER + Vol Down.</li>
-                <li data-translate="rom_install_step7">While on OFOX/TWRP, go to Wipe, Advanced and wipe all partitions.</li>
-                <li data-translate="rom_install_step8">Put OFOX/TWRP in Sideload mode (Advance page).</li>
-                <li data-translate="rom_install_step9">Sideload the ROM: <code>adb sideload C:\Path\to\Rom.zip</code></li>
-                <li data-translate="rom_install_step10">Before restart go to wipe and format data.</li>
-                <li data-translate="rom_install_step11">Reboot and enjoy!</li>
-            </ol>
-        </div>
-    </section>
-
-    <section class="changelog-section">
-        <div class="container">
-            <h2 class="section-title reveal" data-translate="changelog_title">Changelog</h2>
-            <div class="section-title-line reveal"></div>
-            <a target="_blank" href="changelog.html" class="cta-button-secondary reveal" data-translate="view_changelog_button" style="text-decoration:none; display:inline-flex;">
-                <i class="fas fa-clock-rotate-left"></i> View Full Changelog →
-            </a>
-        </div>
-    </section>
-    
     <section id="devices" class="devices-section">
         <div class="container">
-            <h2 class="section-title reveal" data-translate="devices_title">Supported Devices</h2>
-            <div class="section-title-line reveal"></div>
+            <p class="section-kicker" data-translate="devices_kicker">Find your build</p>
+            <h2 class="section-title" data-translate="devices_title">Supported devices</h2>
+            <div class="section-title-line"></div>
+            <p class="section-intro" data-translate="devices_intro">Check the device code and release status before downloading. Builds are not interchangeable.</p>
 
             <div class="device-list">
 
-                <div class="device-card reveal">
+                <div class="device-card">
                     <div class="device-image-wrap">
-                        <img src="assets/images/devices/r9s.png" alt="Samsung Galaxy S21 FE 5G" class="device-img" loading="lazy" onerror="this.style.display='none'; this.parentElement.querySelector('.device-img-fallback').style.display='block';">
-                        <span class="device-img-fallback" style="display:none; font-size:3.5rem; filter:drop-shadow(0 0 16px rgba(232,64,80,0.35));">📱</span>
+                        <img src="assets/images/devices/r9s.webp" width="1428" height="1741" decoding="async" alt="Samsung Galaxy S21 FE 5G" class="device-img" loading="lazy" onerror="this.style.display='none'; this.parentElement.querySelector('.device-img-fallback').style.display='block';">
+                        <span class="device-img-fallback" style="display:none; font-size:3.5rem; filter:drop-shadow(0 0 16px rgba(229, 57, 69,0.35));">📱</span>
                     </div>
                     <div class="device-info">
                         <p class="device-name">Galaxy S21 FE 5G</p>
-                        <p class="device-codename">r9s (old 8.5 release, Nashe version)</p>
+                        <p class="device-codename">r9s · legacy build</p>
                         <div class="device-buttons">
-                            <a href="https://drive.google.com/file/d/1FEOneAXXs12wAwTHQZhDmgGPLxY8INYL/view?usp=sharing" target="_blank" class="download-button drive-button">
+                            <a href="https://drive.google.com/file/d/1FEOneAXXs12wAwTHQZhDmgGPLxY8INYL/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="download-button drive-button">
                                 <i class="fas fa-clock-rotate-left"></i> <span data-translate="btn_old_version">Old Version</span>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <div class="device-card reveal reveal-delay-1">
+                <div class="device-card">
                     <div class="device-image-wrap">
-                        <img src="assets/images/devices/o1s.png" alt="Samsung Galaxy S21 5G" class="device-img" loading="lazy" onerror="this.style.display='none'; this.parentElement.querySelector('.device-img-fallback').style.display='block';">
-                        <span class="device-img-fallback" style="display:none; font-size:3.5rem; filter:drop-shadow(0 0 16px rgba(232,64,80,0.35));">📱</span>
+                        <img src="assets/images/devices/o1s.webp" width="1022" height="1280" decoding="async" alt="Samsung Galaxy S21 5G" class="device-img" loading="lazy" onerror="this.style.display='none'; this.parentElement.querySelector('.device-img-fallback').style.display='block';">
+                        <span class="device-img-fallback" style="display:none; font-size:3.5rem; filter:drop-shadow(0 0 16px rgba(229, 57, 69,0.35));">📱</span>
                     </div>
                     <div class="device-info">
                         <p class="device-name">Galaxy S21 5G</p>
@@ -355,7 +238,7 @@
                         <p class="device-version-note" data-translate="device_version_free">Current free version: <strong>8.6.0</strong></p>
                         <p class="device-version-note gold" data-translate="device_version_vip">VIP version available: <strong>8.6.2</strong></p>
                         <div class="device-buttons">
-                            <a href="https://drive.google.com/drive/u/0/folders/18P487CvPtosp3oseAY56Q-kbw_XkqeWE" target="_blank" class="download-button drive-button">
+                            <a href="https://drive.google.com/drive/u/0/folders/18P487CvPtosp3oseAY56Q-kbw_XkqeWE" target="_blank" rel="noopener noreferrer" class="download-button drive-button">
                                 <i class="fas fa-clock-rotate-left"></i> <span data-translate="btn_old_version">Old Version</span>
                             </a>
                             <a href="vip.html#plans" class="download-button vip-download-button">
@@ -365,10 +248,10 @@
                     </div>
                 </div>
 
-                <div class="device-card reveal reveal-delay-2">
+                <div class="device-card">
                     <div class="device-image-wrap">
-                        <img src="assets/images/devices/t2s.png" alt="Samsung Galaxy S21+ 5G" class="device-img" loading="lazy" onerror="this.style.display='none'; this.parentElement.querySelector('.device-img-fallback').style.display='block';">
-                        <span class="device-img-fallback" style="display:none; font-size:3.5rem; filter:drop-shadow(0 0 16px rgba(232,64,80,0.35));">📱</span>
+                        <img src="assets/images/devices/t2s.webp" width="1013" height="1280" decoding="async" alt="Samsung Galaxy S21+ 5G" class="device-img" loading="lazy" onerror="this.style.display='none'; this.parentElement.querySelector('.device-img-fallback').style.display='block';">
+                        <span class="device-img-fallback" style="display:none; font-size:3.5rem; filter:drop-shadow(0 0 16px rgba(229, 57, 69,0.35));">📱</span>
                     </div>
                     <div class="device-info">
                         <p class="device-name">Galaxy S21+</p>
@@ -376,7 +259,7 @@
                         <p class="device-version-note" data-translate="device_version_free">Current free version: <strong>8.6.0</strong></p>
                         <p class="device-version-note gold" data-translate="device_version_vip">VIP version available: <strong>8.6.2</strong></p>
                         <div class="device-buttons">
-                            <a href="https://drive.google.com/file/d/1VIsLXOjD4r672OyPDScXTS_wgBGI8f1s/view?usp=drive_link" target="_blank" class="download-button drive-button">
+                            <a href="https://drive.google.com/file/d/1VIsLXOjD4r672OyPDScXTS_wgBGI8f1s/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="download-button drive-button">
                                 <i class="fas fa-clock-rotate-left"></i> <span data-translate="btn_old_version">Old Version</span>
                             </a>
                             <a href="vip.html#plans" class="download-button vip-download-button">
@@ -386,10 +269,10 @@
                     </div>
                 </div>
 
-                <div class="device-card vip-only reveal reveal-delay-3">
+                <div class="device-card vip-only">
                     <div class="device-image-wrap">
-                        <img src="assets/images/devices/p3s.png" alt="Samsung Galaxy S21 Ultra" class="device-img" loading="lazy" onerror="this.style.display='none'; this.parentElement.querySelector('.device-img-fallback').style.display='block';">
-                        <span class="device-img-fallback" style="display:none; font-size:3.5rem; filter:drop-shadow(0 0 16px rgba(232,64,80,0.35));">📱</span>
+                        <img src="assets/images/devices/p3s.webp" width="273" height="332" decoding="async" alt="Samsung Galaxy S21 Ultra" class="device-img" loading="lazy" onerror="this.style.display='none'; this.parentElement.querySelector('.device-img-fallback').style.display='block';">
+                        <span class="device-img-fallback" style="display:none; font-size:3.5rem; filter:drop-shadow(0 0 16px rgba(229, 57, 69,0.35));">📱</span>
                     </div>
                     <div class="device-info">
                         <p class="device-name">Galaxy S21 Ultra</p>
@@ -406,18 +289,233 @@
         </div>
     </section>
 
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-heading">
+                <p class="section-kicker" data-translate="about_kicker">The project</p>
+                <h2 class="section-title" data-translate="about_title">Built around the Galaxy S21.</h2>
+                <div class="section-title-line"></div>
+            </div>
+            <div class="about-copy">
+                <p class="about-description" data-translate="what_is_custom_rom">Elite UI is a community-built One UI ROM for Samsung’s Exynos Galaxy S21 family. It brings newer Galaxy software to familiar hardware, with changes guided by the people who use it.</p>
+                <p class="about-description" data-translate="what_is_elite_ui">From Glaze UX and Galaxy AI ports to camera controls and kernel tuning, each release balances daily usability with the freedom to make the phone your own. Feature availability varies by device and build.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section">
+        <div class="container">
+            <p class="section-kicker" data-translate="features_kicker">A guided tour</p>
+            <h2 class="section-title" data-translate="features_title">See what changes day to day.</h2>
+            <div class="section-title-line"></div>
+            <p class="section-intro feature-explorer-intro" data-translate="features_intro">Take a guided look at four parts of the Elite UI experience.</p>
+
+            <div class="feature-explorer" data-feature-explorer>
+                <div class="feature-tabs" role="tablist" aria-label="Explore Elite UI" data-translate-aria="features_tablist_label">
+                    <button class="feature-tab active" id="feature-tab-interface" type="button" role="tab" aria-selected="true" aria-controls="feature-panel-interface" tabindex="0" data-feature-tab="interface">
+                        <span class="feature-tab-index">01</span><span data-translate="feature_tab_interface">Interface</span>
+                    </button>
+                    <button class="feature-tab" id="feature-tab-camera" type="button" role="tab" aria-selected="false" aria-controls="feature-panel-camera" tabindex="-1" data-feature-tab="camera">
+                        <span class="feature-tab-index">02</span><span data-translate="feature_tab_camera">Camera</span>
+                    </button>
+                    <button class="feature-tab" id="feature-tab-performance" type="button" role="tab" aria-selected="false" aria-controls="feature-panel-performance" tabindex="-1" data-feature-tab="performance">
+                        <span class="feature-tab-index">03</span><span data-translate="feature_tab_performance">Performance</span>
+                    </button>
+                    <button class="feature-tab" id="feature-tab-control" type="button" role="tab" aria-selected="false" aria-controls="feature-panel-control" tabindex="-1" data-feature-tab="control">
+                        <span class="feature-tab-index">04</span><span data-translate="feature_tab_control">Control</span>
+                    </button>
+                </div>
+
+                <div class="feature-stage">
+                    <section class="feature-panel active" id="feature-panel-interface" role="tabpanel" aria-labelledby="feature-tab-interface" tabindex="0" data-feature-panel="interface">
+                        <div class="feature-panel-copy">
+                            <p class="feature-panel-index">01 <span data-translate="feature_tab_interface">Interface</span></p>
+                            <h3 data-translate="feature_interface_title">One UI, with its own point of view.</h3>
+                            <p data-translate="feature_interface_desc">Glaze UX refines blur, icons and motion, while selected Galaxy AI tools add new ways to get things done. Availability varies by device and build.</p>
+                            <a href="#screenshots" class="feature-panel-link"><span data-translate="feature_gallery_link">See real screens</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                        <div class="feature-panel-visual">
+                            <span class="feature-visual-caption" data-translate="feature_visual_interface">The quick panel, reworked</span>
+                            <img src="images/screenshot3.jpg" alt="Elite UI quick settings interface" width="576" height="1280" loading="lazy" decoding="async">
+                            <span class="feature-visual-mark" aria-hidden="true">EUI / 01</span>
+                        </div>
+                    </section>
+
+                    <section class="feature-panel" id="feature-panel-camera" role="tabpanel" aria-labelledby="feature-tab-camera" tabindex="0" data-feature-panel="camera" hidden>
+                        <div class="feature-panel-copy">
+                            <p class="feature-panel-index">02 <span data-translate="feature_tab_camera">Camera</span></p>
+                            <h3 data-translate="feature_camera_title">More room to make the shot yours.</h3>
+                            <p data-translate="feature_camera_desc">Expanded Camera2 and RAW access, Pro controls for the telephoto lens, and Pro Video up to 4K at 120 fps. Options vary by device and camera.</p>
+                            <a href="#screenshots" class="feature-panel-link"><span data-translate="feature_gallery_link">See real screens</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                        <div class="feature-panel-visual feature-camera-visual" aria-hidden="true">
+                            <span class="feature-visual-caption" data-translate="feature_visual_camera">Pro Video</span>
+                            <div class="camera-spec" aria-hidden="true">
+                                <span class="camera-spec-label">PRO VIDEO</span>
+                                <strong>4K</strong>
+                                <span class="camera-spec-rate">120 <small>fps</small></span>
+                                <span class="camera-spec-rule"></span>
+                                <span class="camera-spec-lenses">WIDE <i></i> TELEPHOTO</span>
+                            </div>
+                            <span class="feature-visual-mark" aria-hidden="true">EUI / 02</span>
+                        </div>
+                    </section>
+
+                    <section class="feature-panel" id="feature-panel-performance" role="tabpanel" aria-labelledby="feature-tab-performance" tabindex="0" data-feature-panel="performance" hidden>
+                        <div class="feature-panel-copy">
+                            <p class="feature-panel-index">03 <span data-translate="feature_tab_performance">Performance</span></p>
+                            <h3 data-translate="feature_performance_title">Tuning built around Exynos 2100.</h3>
+                            <p data-translate="feature_performance_desc">Floppy Kernel and Elite UI Settings bring performance modes, temperatures, memory and battery stats together. The tools show system behavior; results depend on use.</p>
+                            <a href="#screenshots" class="feature-panel-link"><span data-translate="feature_gallery_link">See real screens</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                        <div class="feature-panel-visual">
+                            <span class="feature-visual-caption" data-translate="feature_visual_performance">System benchmark</span>
+                            <img src="images/screenshot11.jpg" alt="Benchmark results on an Exynos Galaxy S21" width="576" height="1280" loading="lazy" decoding="async">
+                            <span class="feature-visual-mark" aria-hidden="true">EUI / 03</span>
+                        </div>
+                    </section>
+
+                    <section class="feature-panel" id="feature-panel-control" role="tabpanel" aria-labelledby="feature-tab-control" tabindex="0" data-feature-panel="control" hidden>
+                        <div class="feature-panel-copy">
+                            <p class="feature-panel-index">04 <span data-translate="feature_tab_control">Control</span></p>
+                            <h3 data-translate="feature_control_title">More of the phone is yours to shape.</h3>
+                            <p data-translate="feature_control_desc">KernelSU, system privacy tools and Elite App Manager add options for advanced users. Third-party app compatibility depends on each app and your setup.</p>
+                            <a href="#screenshots" class="feature-panel-link"><span data-translate="feature_gallery_link">See real screens</span><i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                        <div class="feature-panel-visual">
+                            <span class="feature-visual-caption" data-translate="feature_visual_control">Elite UI Settings</span>
+                            <img src="images/screenshot5.jpg" alt="Elite UI Settings app" width="314" height="1280" loading="lazy" decoding="async">
+                            <span class="feature-visual-mark" aria-hidden="true">EUI / 04</span>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="screenshots" class="screenshots-section">
+        <div class="container">
+            <p class="section-kicker" data-translate="screenshots_kicker">On the phone</p>
+            <h2 class="section-title" data-translate="screenshots_title">A closer look.</h2>
+            <div class="section-title-line"></div>
+            <p class="section-intro" data-translate="screenshots_intro">Real screens from the current build, captured on supported Galaxy devices.</p>
+            <div class="carousel-container-desktop">
+                <div class="screenshots-grid-desktop">
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot1.jpg" alt="Elite UI Galaxy lock screen" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot2.jpg" alt="Elite UI always-on display" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot3.jpg" alt="Elite UI quick settings panel" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot4.jpg" alt="Elite UI notification shade" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot5.jpg" alt="Elite UI settings home" width="314" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot6.jpg" alt="Elite UI settings menu" width="261" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot7.jpg" alt="Elite UI software information" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot8.jpg" alt="Elite UI media controls" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot9.jpg" alt="Elite UI Galaxy AI screen" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                </div>
+                <button class="carousel-button desktop-prev" id="desktopPrevBtn">&#10094;</button>
+                <button class="carousel-button desktop-next" id="desktopNextBtn">&#10095;</button>
+            </div>
+            <div class="carousel-container">
+                <div class="screenshots-grid">
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot1.jpg" alt="Elite UI Galaxy lock screen" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot2.jpg" alt="Elite UI always-on display" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot3.jpg" alt="Elite UI quick settings panel" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot4.jpg" alt="Elite UI notification shade" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot5.jpg" alt="Elite UI settings home" width="314" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot6.jpg" alt="Elite UI settings menu" width="261" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot7.jpg" alt="Elite UI software information" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot8.jpg" alt="Elite UI media controls" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                    <div class="screenshot-item"><div class="screenshot-frame"><img src="images/screenshot9.jpg" alt="Elite UI Galaxy AI screen" width="576" height="1280" loading="lazy" decoding="async"></div></div>
+                </div>
+                <button class="carousel-button prev">&#10094;</button>
+                <button class="carousel-button next">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="vip-promo-section">
+        <div class="container">
+            <div class="vip-promo-card">
+                <span class="vip-crown" aria-hidden="true"><i class="fas fa-crown"></i></span>
+                <h2 class="vip-promo-title" data-translate="vip_promo_title">
+                    Support the project. Get <span class="gold">VIP access</span>.
+                </h2>
+                <p class="vip-promo-desc" data-translate="vip_promo_desc">
+                    VIP helps fund development and includes early builds, priority support, and access to a private Telegram group.
+                </p>
+                <div class="vip-benefits-mini">
+                    <span class="vip-benefit-pill" data-translate="vip_pill_1">Early builds</span>
+                    <span class="vip-benefit-pill" data-translate="vip_pill_2">Release updates</span>
+                    <span class="vip-benefit-pill" data-translate="vip_pill_3">Priority support</span>
+                    <span class="vip-benefit-pill" data-translate="vip_pill_4">Feature voting</span>
+                    <span class="vip-benefit-pill" data-translate="vip_pill_5">Private Telegram group</span>
+                </div>
+                <div class="vip-promo-actions">
+                    <a href="vip.html" class="cta-button vip-btn" data-translate="vip_plans_btn">
+                        View VIP membership
+                    </a>
+                    <a href="https://t.me/eliteui" target="_blank" rel="noopener noreferrer" class="cta-button-secondary" data-translate="join_community_btn">Join Community</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="install-guide" class="install-steps-section">
+        <div class="container">
+            <p class="section-kicker" data-translate="install_kicker">Before you flash</p>
+            <h2 class="section-title" data-translate="install_steps_title">Install guide</h2>
+            <div class="section-title-line"></div>
+            <p class="section-intro" data-translate="install_intro">Before starting, check the release status, prerequisites and known issues for your model.</p>
+
+            <div class="release-guide-card">
+                <span class="release-guide-index" aria-hidden="true">01</span>
+                <div class="release-guide-copy">
+                    <h3 data-translate="install_device_title">Use the guide for your device</h3>
+                    <p data-translate="install_device_copy">Recovery, firmware and data wipe requirements vary by model and build. Follow the guide published with the release for your exact device.</p>
+                </div>
+                <a href="https://t.me/eliteui" target="_blank" rel="noopener noreferrer" class="cta-button-secondary">
+                    <i class="fab fa-telegram" aria-hidden="true"></i>
+                    <span data-translate="install_device_link">Open the release channel</span>
+                </a>
+            </div>
+
+            <h3 class="disclaimer-title" data-translate="disclaimer_title">Before you begin</h3>
+            <div class="disclaimer-box">
+                <ul>
+                    <li data-translate="disclaimer_1">Installing custom firmware may affect your warranty and Samsung Knox features.</li>
+                    <li data-translate="disclaimer_2">A wrong file or missed step can erase data or prevent the phone from booting.</li>
+                    <li data-translate="disclaimer_3">Back up your data and confirm the device model, firmware, and release notes before you start.</li>
+                    <li data-translate="disclaimer_4">You are responsible for the changes you make to your device.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="changelog-section">
+        <div class="container">
+            <p class="section-kicker" data-translate="changelog_kicker">What changed</p>
+            <h2 class="section-title" data-translate="changelog_title">Release notes</h2>
+            <div class="section-title-line"></div>
+            <a href="changelog.html" class="cta-button-secondary" data-translate="view_changelog_button">
+                <i class="fas fa-clock-rotate-left"></i> View Full Changelog →
+            </a>
+        </div>
+    </section>
+
+
+
 </main>
 
 <footer class="footer">
     <div class="container">
         <div class="footer-inner">
-            <a href="#" class="footer-logo">Elite UI</a>
+            <a href="#" class="footer-logo"><img src="assets/logo.png" alt="" class="footer-logo-mark">Elite UI</a>
             <div class="footer-links">
                 <a href="#features" data-translate="features_link">Features</a>
                 <a href="#devices" data-translate="devices_link">Devices</a>
                 <a href="vip.html" data-translate="vip_link">VIP</a>
                 <a href="changelog.html" data-translate="changelog_title">Changelog</a>
-                <a href="https://t.me/eliteui" target="_blank" data-translate="telegram_button">Telegram</a>
+                <a href="https://t.me/eliteui" target="_blank" rel="noopener noreferrer" data-translate="telegram_button">Telegram</a>
             </div>
             <p class="footer-credits" data-translate="credits">Credits to Tizziano Provenzano 'elite', SAMSUNG, ExtremeROM, Ronoa Enzo🇦🇷, Ravindu🇱🇰, Orangecat🇹🇭, oevrik🇷🇺, ExtremeXT🇷🇴, Luminance🇻🇳, FPSensor🇦🇷, Flopster🇦🇷, Pritam🇮🇳, Matteo🇮🇹, Pablo🇦🇷, Nico Lopez🇦🇷, LZTEAMPROJECT🇧🇷</p>
             <p class="footer-copy">&copy; 2026 Elite UI Project. All rights reserved.</p>
