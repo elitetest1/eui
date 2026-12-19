@@ -106,75 +106,96 @@
 <div id="scroll-progress"></div>
 <div class="mobile-overlay" id="mobile-overlay"></div>
 
-<nav class="navbar" id="navbar">
+<header class="navbar" id="navbar">
     <div class="container">
         <a href="index.html" class="logo"><img src="assets/logo.png" alt="" class="logo-mark">Elite UI</a>
 
         <div class="nav-right-section">
-            <div class="nav-menu" id="mobile-menu">
-                <div class="nav-menu-header">
-                    <div class="nav-menu-brand">
-                        <span class="nav-menu-logo">Elite UI</span>
-                        <span class="nav-menu-tag">OneUI 8.5 Custom ROM</span>
-                    </div>
-                </div>
-
-                <div class="nav-menu-scroll">
-                    <div class="nav-menu-section">
-                        <span class="nav-menu-section-label" data-translate="menu_section_navigate">Navigate</span>
-                        <a href="index.html" class="nav-menu-link"><i class="fas fa-house"></i><span data-translate="menu_home">Home</span></a>
-                        <a href="index.html#features" class="nav-menu-link"><i class="fas fa-star"></i><span data-translate="features_link">Features</span></a>
-                        <a href="index.html#screenshots" class="nav-menu-link"><i class="fas fa-images"></i><span data-translate="screenshots_link">Screenshots</span></a>
-                        <a href="index.html#devices" class="nav-menu-link"><i class="fas fa-mobile-screen-button"></i><span data-translate="devices_link">Supported Devices</span></a>
-                        <a href="index.html#install-guide" class="nav-menu-link"><i class="fas fa-download"></i><span data-translate="menu_install_guide">Install Guide</span></a>
-                        <a href="changelog.html" class="nav-menu-link active"><i class="fas fa-clock-rotate-left"></i><span data-translate="changelog_title">Changelog</span></a>
-                        <a href="vip.html" class="nav-menu-link nav-vip-flat"><span data-translate="vip_link">VIP</span></a>
-                    </div>
-
-                    <a href="vip.html" class="nav-menu-vip-card">
-                        <div class="nav-menu-vip-icon"><i class="fas fa-crown"></i></div>
-                        <div class="nav-menu-vip-text">
-                            <span class="nav-menu-vip-title" data-translate="menu_vip_title">VIP Membership</span>
-                            <span class="nav-menu-vip-blurb" data-translate="menu_vip_blurb">Exclusive devices, faster support &amp; more</span>
-                        </div>
-                        <i class="fas fa-chevron-right nav-menu-vip-arrow"></i>
-                    </a>
-
-                    <div class="nav-menu-section">
-                        <span class="nav-menu-section-label" data-translate="menu_section_community">Community</span>
-                        <a href="https://t.me/eliteui" target="_blank" rel="noopener noreferrer" class="nav-menu-link"><i class="fab fa-telegram"></i><span data-translate="telegram_button">Telegram</span></a>
-                        <button type="button" class="nav-menu-link nav-menu-totop" id="nav-menu-totop"><i class="fas fa-arrow-up"></i><span data-translate="menu_back_top">Back to Top</span></button>
-                    </div>
-                </div>
-
-                <div class="nav-menu-footer">
-                    <div class="nav-menu-langs">
-                        <button class="lang-option active" data-value="en">EN</button>
-                        <button class="lang-option" data-value="es">ES</button>
-                        <button class="lang-option" data-value="hi">HI</button>
-                        <button class="lang-option" data-value="pt">PT</button>
-                    </div>
-                    <p class="nav-menu-footer-text">Elite UI &copy; 2026</p>
-                </div>
-            </div>
+            <nav class="desktop-nav" aria-label="Primary navigation" data-translate-aria="menu_primary_label">
+                <a href="index.html#features" data-translate="features_link">Features</a>
+                <a href="index.html#screenshots" data-translate="screenshots_link">Screenshots</a>
+                <a href="index.html#devices" data-translate="devices_link">Devices</a>
+                <a href="index.html#install-guide" data-translate="menu_install_guide">Install Guide</a>
+                <a href="changelog.html" class="active" data-translate="changelog_title">Changelog</a>
+                <a href="vip.html" class="desktop-nav-vip" data-translate="vip_link">VIP</a>
+            </nav>
 
             <div class="nav-controls">
                 <div class="lang-wrapper">
-                    <button id="lang-menu-btn" class="lang-btn" aria-label="Select language">
+                    <button id="lang-menu-btn" class="lang-btn" type="button" aria-label="Select language" data-translate-aria="menu_language" aria-expanded="false" aria-controls="lang-dropdown">
                         <i class="fas fa-globe"></i> <span class="current-lang">EN</span>
                     </button>
-                    <div id="lang-dropdown" class="lang-dropdown">
-                        <button class="lang-option active" data-value="en">English</button>
-                        <button class="lang-option" data-value="es">Español</button>
-                        <button class="lang-option" data-value="hi">हिन्दी</button>
-                        <button class="lang-option" data-value="pt">Português</button>
+                    <div id="lang-dropdown" class="lang-dropdown" role="group" aria-label="Language" data-translate-aria="menu_language">
+                        <button class="lang-option active" type="button" data-value="en" aria-pressed="true">English</button>
+                        <button class="lang-option" type="button" data-value="es" aria-pressed="false">Español</button>
+                        <button class="lang-option" type="button" data-value="hi" aria-pressed="false">हिन्दी</button>
+                        <button class="lang-option" type="button" data-value="pt" aria-pressed="false">Português</button>
                     </div>
                 </div>
 
-                <button class="hamburger" id="hamburger-btn" aria-label="Menu">
-                    <span></span><span></span><span></span>
+                <button class="hamburger" id="hamburger-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="hamburger-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+                    <span id="hamburger-label">Menu</span>
                 </button>
             </div>
+        </div>
+    </div>
+</header>
+
+<nav class="nav-menu" id="mobile-menu" aria-label="Mobile navigation" data-translate-aria="menu_nav_label" aria-hidden="true" inert>
+    <div class="nav-menu-header">
+        <div class="nav-menu-brand">
+            <span class="nav-menu-logo">Elite UI</span>
+            <span class="nav-menu-tag" data-translate="menu_release_status">Android 16 · One UI 8.5</span>
+        </div>
+        <button class="nav-menu-close" id="mobile-menu-close" type="button" aria-label="Close menu">
+            <i class="fas fa-xmark" aria-hidden="true"></i>
+        </button>
+    </div>
+
+    <div class="nav-menu-scroll">
+        <section class="nav-menu-shortcuts" aria-label="Quick links" data-translate-aria="menu_quicklinks_label">
+            <h2 class="nav-menu-section-label" data-translate="menu_section_shortcuts">Shortcuts</h2>
+            <a href="index.html#devices" class="nav-menu-shortcut nav-menu-build">
+                <i class="fas fa-mobile-screen-button" aria-hidden="true"></i>
+                <span data-translate="menu_builds">Find your device build</span>
+                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+            <a href="changelog.html" class="nav-menu-shortcut nav-menu-release active">
+                <i class="fas fa-clock-rotate-left" aria-hidden="true"></i>
+                <span data-translate="menu_releases">Release notes</span>
+                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </a>
+        </section>
+
+        <section class="nav-menu-section">
+            <h2 class="nav-menu-section-label" data-translate="menu_section_explore">Explore</h2>
+            <a href="index.html#features" class="nav-menu-link"><i class="fas fa-layer-group" aria-hidden="true"></i><span data-translate="menu_features">ROM overview</span></a>
+            <a href="index.html#screenshots" class="nav-menu-link"><i class="fas fa-images" aria-hidden="true"></i><span data-translate="screenshots_link">Screenshots</span></a>
+            <a href="index.html#install-guide" class="nav-menu-link"><i class="fas fa-list-check" aria-hidden="true"></i><span data-translate="menu_install_guide">Install guide</span></a>
+            <a href="vip.html" class="nav-menu-link"><i class="fas fa-crown" aria-hidden="true"></i><span data-translate="vip_link">VIP</span></a>
+        </section>
+
+        <section class="nav-menu-community">
+            <div>
+                <h2 data-translate="menu_section_community">Community</h2>
+                <p data-translate="menu_community_copy">Release updates and help from the community.</p>
+            </div>
+            <a href="https://t.me/eliteui" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-telegram" aria-hidden="true"></i>
+                <span data-translate="telegram_button">Telegram</span>
+                <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+        </section>
+    </div>
+
+    <div class="nav-menu-footer">
+        <span class="nav-menu-language-label" data-translate="menu_language">Language</span>
+        <div class="nav-menu-langs" role="group" aria-label="Language" data-translate-aria="menu_language">
+            <button type="button" class="lang-option active" data-value="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-option" data-value="es" aria-pressed="false">ES</button>
+            <button type="button" class="lang-option" data-value="hi" aria-pressed="false">HI</button>
+            <button type="button" class="lang-option" data-value="pt" aria-pressed="false">PT</button>
         </div>
     </div>
 </nav>
@@ -194,9 +215,19 @@
 
             <div class="changelog-entry latest">
                 <div class="changelog-version-tag">Latest Release — <span class="vip-highlight">⭐ VIP Exclusive</span></div>
-                <h3>Elite UI v8.6.1</h3>
+                <h3>Elite UI v8.6.2</h3>
+                <ul>
+                    <li>New Dynamic Island.</li>
+                    <li>Fixed NPU Wakelock issue</li>
+                    <li>Fixed high battery drain on standby</li>
+                    <li>Added G991N support*</li>
+                    <li>Another minor changes.</li>
+                </ul>
+            </div>
 
-                <p style="margin-bottom:1rem; color:var(--text-muted); font-size:0.9rem;">This release is exclusively available to <strong style="color:#ff6872;">VIP members</strong>. <a href="vip.html" style="color:var(--primary-color);">Get VIP access →</a></p>
+            <div class="changelog-entry">
+                <div class="changelog-version-tag">Free Release</div>
+                <h3>Elite UI v8.6.1</h3>
 
                 <p style="font-weight:600; margin-bottom:0.4rem;">🚀 Initial 8.6.1</p>
                 <ul>
