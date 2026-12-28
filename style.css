@@ -3054,6 +3054,13 @@ body {
     object-position: center top;
 }
 
+.feature-panel-visual > img.benchmark-image {
+    object-fit: contain;
+    object-position: center;
+    padding: 0.75rem;
+    box-sizing: border-box;
+}
+
 .feature-visual-caption,
 .feature-visual-mark {
     position: absolute;
