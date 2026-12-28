@@ -86,7 +86,7 @@ document.addEventListener('DOMContentLoaded', () => {
             btn_download_files: "Download Files",
             btn_get_latest_vip: "Get Latest — VIP",
             device_version_free: "Current free version: <strong>8.6.1</strong>",
-            device_version_vip: "VIP version available: <strong>8.6.2</strong>",
+            device_version_vip: "VIP version available: <strong>8.6.3</strong>",
             // --- VIP PAGE TRANSLATIONS ---
             vip_hero_badge: "Active Members Worldwide",
             vip_hero_title: "Join <span class='gold'>VIP</span> Access",
@@ -239,7 +239,7 @@ document.addEventListener('DOMContentLoaded', () => {
             btn_download_files: "Descargar archivos",
             btn_get_latest_vip: "Obtener la última — VIP",
             device_version_free: "Versión gratuita actual: <strong>8.6.1</strong>",
-            device_version_vip: "Versión VIP disponible: <strong>8.6.2</strong>",
+            device_version_vip: "Versión VIP disponible: <strong>8.6.3</strong>",
             // --- VIP PAGE TRANSLATIONS ---
             vip_hero_badge: "Miembros Activos en el Mundo",
             vip_hero_title: "Únete al Acceso <span class='gold'>VIP</span>",
@@ -392,7 +392,7 @@ document.addEventListener('DOMContentLoaded', () => {
             btn_download_files: "फ़ाइलें डाउनलोड करें",
             btn_get_latest_vip: "नवीनतम पाएं — VIP",
             device_version_free: "मौजूदा फ्री वर्शन: <strong>8.6.1</strong>",
-            device_version_vip: "वीआईपी वर्शन उपलब्ध: <strong>8.6.2</strong>",
+            device_version_vip: "वीआईपी वर्शन उपलब्ध: <strong>8.6.3</strong>",
             // --- VIP PAGE TRANSLATIONS ---
             vip_hero_badge: "दुनिया भर में सक्रिय सदस्य",
             vip_hero_title: "<span class='gold'>वीआईपी</span> एक्सेस से जुड़ें",
@@ -545,7 +545,7 @@ document.addEventListener('DOMContentLoaded', () => {
             btn_download_files: "Baixar arquivos",
             btn_get_latest_vip: "Obter a mais recente — VIP",
             device_version_free: "Versão gratuita atual: <strong>8.6.1</strong>",
-            device_version_vip: "Versão VIP disponível: <strong>8.6.2</strong>",
+            device_version_vip: "Versão VIP disponível: <strong>8.6.3</strong>",
             // --- VIP PAGE TRANSLATIONS ---
             vip_hero_badge: "Membros Ativos no Mundo",
             vip_hero_title: "Junte-se ao Acesso <span class='gold'>VIP</span>",

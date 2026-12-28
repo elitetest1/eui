@@ -215,6 +215,45 @@
 
             <div class="changelog-entry latest">
                 <div class="changelog-version-tag">Latest Release — <span class="vip-highlight">⭐ VIP Exclusive</span></div>
+                <h3>Elite UI v8.6.3</h3>
+
+                <p style="font-weight:600; margin-bottom:0.4rem;">Fixed defunct Un1ca Toggles inside Elite UI Settings &gt; Additional Settings</p>
+                <p>Every toggle in this submenu now operates as intended. While several of these parameters were already enabled by default, the underlying discrepancy stemmed from orphaned controls wired to unimplemented routines—those loose ends have now been properly integrated and reconciled.</p>
+
+                <p style="font-weight:600; margin:1rem 0 0.4rem;">New “Panic PIN” feature</p>
+                <p>This build introduces Panic PIN, a safeguard modeled after GrapheneOS’s renowned Duress PIN. All pertinent configuration guidance can be found under Elite UI Settings &gt; Panic PIN.</p>
+                <p>Entering a predesignated PIN triggers an instantaneous, irrevocable factory wipe, obliterating your data on the spot should you ever be coerced into unlocking your device (an indispensable contingency whether you are facing a mugging, concealing an indiscretion, or dabbling in legally dubious territory).</p>
+
+                <p style="font-weight:600; margin:1rem 0 0.4rem;">Overhauled Elite UIsland</p>
+                <p>Elite UI’s signature interpretation of the Dynamic Island has been substantially refined. This iteration empowers you to:</p>
+                <ol>
+                    <li>Track turn-by-turn Google Maps navigation cues in real time.</li>
+                    <li>Monitor your Bluetooth earbuds’ battery telemetry every time you unlock the device.</li>
+                    <li>Receive unobtrusive, context-aware battery alerts.</li>
+                    <li>Toggle the flashlight and modulate its luminance directly from the island.</li>
+                    <li>Enjoy rectified, markedly smoother transition animations.</li>
+                    <li>Uncover a plethora of additional subtleties once you flash this build!</li>
+                </ol>
+
+                <p style="font-weight:600; margin:1rem 0 0.4rem;">Fixed spurious SystemUI reboots</p>
+                <p>Previously, the patch tasked with neutralizing KnoxGuard was only partially propagated, leaving behind an anomalous hybrid state. Whenever it faulted, it cascaded straight into Zygote and precipitated an abrupt SystemUI restart. That instability has now been definitively eradicated.</p>
+
+                <p style="font-weight:600; margin:1rem 0 0.4rem;">Kernel Upstream (bringup)</p>
+                <p>The developer behind Floppy Kernel (@Flopster101) has accomplished the formidable feat of migrating our antiquated Android 11 kernel onto a substantially modernized, streamlined architecture that eclipses its predecessor across virtually every benchmark metric. Upstream kernel bring-ups are pivotal, and a sweeping proportion of the perceptible fluidity and efficiency gains in this release stem directly from it—sincere gratitude to Flopster for the relentless engineering effort.</p>
+
+                <p style="font-weight:600; margin:1rem 0 0.4rem;">S21+ &amp; S21 5G: Calibrated Memory Management</p>
+                <p>SLMK (Samsung Low Memory Killer) thresholds have been meticulously recalibrated to strike an optimal equilibrium between resilient multitasking and battery longevity. Previously—most conspicuously on t2s—overly permissive retention policies hoarded an excessive volume of dormant background apps, inducing perceptible stutter and superfluous battery drain.</p>
+
+                <p style="font-weight:600; margin:1rem 0 0.4rem;">WIP: Revamped Notification Panel Animations</p>
+                <p>Stock One UI’s notification shade transitions remain remarkably jarring—reminiscent of a rigid PowerPoint presentation rather than a contemporary flagship UI. I’ve implemented an elastic bounce physics effect that continuously tracks your finger, rendering the experience far more fluid, tactile, and intuitive. Besides, given that Samsung no longer makes any pretense of concealing its penchant for emulating Apple’s every move (as already evidenced by the Dynamic Island emerging in One UI 9.5), it is only a matter of time before this inevitably materializes in One UI / Galaxy OS anyway.</p>
+
+                <ul>
+                    <li>Sundry under-the-hood optimizations and ancillary codebase refinements.</li>
+                </ul>
+            </div>
+
+            <div class="changelog-entry">
+                <div class="changelog-version-tag"><span class="vip-highlight">⭐ VIP Exclusive</span></div>
                 <h3>Elite UI v8.6.2</h3>
                 <ul>
                     <li>New Dynamic Island.</li>

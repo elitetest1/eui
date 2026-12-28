@@ -887,6 +887,9 @@ body {
 }
 
 .changelog-entry ul { list-style: none; padding: 0; }
+.changelog-entry ol { list-style: none; padding: 0; counter-reset: release-step; }
+.changelog-entry ol li { counter-increment: release-step; }
+.changelog-entry ol li::before { content: counter(release-step) "."; }
 
 .changelog-entry li {
     margin-bottom: 0.65rem;
